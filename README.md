@@ -19,6 +19,7 @@ Data: Tamil Nadu "Production of Principal Crops by Districts" (tn.data.gov.in), 
 | `scripts/test_analysis.py` | Six checks (run: `python3 -m pytest -q scripts/test_analysis.py`) |
 | `analysis/numbers.json` | Every figure used in the charts and write-up |
 | `analysis/comparison.md` | Raw-file figures against script figures; all matched |
+| `demo/demo_script.md` | Script and shot list for the 2 to 3 minute demo video |
 | `writeup/brief7_writeup.md` | Write-up under the 9 OfEd headings. Parts marked [TO FILL] need the real people tests, outside AI check and links |
 
 Run order: `scripts/clean.py`, then `scripts/analysis.py`, then the tests.
