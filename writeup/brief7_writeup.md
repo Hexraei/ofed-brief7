@@ -6,7 +6,7 @@ I looked for a story in the public crop production figures for Tamil Nadu's dist
 - SHB 2019 table: https://tn.data.gov.in/resource/production-principal-crops-districts-shb-2019
 - SHB 2020 table: https://tn.data.gov.in/resource/production-principal-crops-districts-shb-2020
 
-Each table has 31 districts and 12 crops, with production in tonnes and each district's share of the state total. I treated the three tables as 2014-15, 2018-19 and 2019-20. [TO FILL: the page titles say "SHB 2019" and "SHB 2020", which are handbook years. Open each page, find the crop year the table covers (the file itself does not say), and fix the labels here and in the charts if they differ from 2018-19 and 2019-20.] Only three years are in the data, so I cannot say anything about the years in between.
+Each table has 31 districts and 12 crops, with production in tonnes and each district's share of the state total. I treated the three tables as 2014-15, 2018-19 and 2019-20. [TO FILL: the portal pages give only the handbook year ("SHB 2019", "SHB 2020"), the publish date (SHB 2020 page: 09/08/2021) and no crop year. Find the crop year each table covers in the handbook itself, and fix the labels here and in the charts if they differ from 2018-19 and 2019-20.] Only three years are in the data, so I cannot say anything about the years in between.
 
 ## Steps
 1. I downloaded the three CSV files and kept the originals unchanged in a folder called `raw`.
