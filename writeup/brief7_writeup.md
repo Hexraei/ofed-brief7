@@ -48,7 +48,7 @@ All 24 figures in it match my script's output, and it made no unsupported claims
 ## Real test
 **Plan.** Readers saw only the three charts and were asked: What is this chart telling you? Which district or year stands out? What would you want to know that it does not say? A misread is anything the data does not support. Each finding is also checked against a second source.
 
-**Test rounds.** Tests were conducted by Sutharshan, Barathkumar and Jasper with AI assistance (they used Claude and Codex), followed by Sutharshan and Jasper for a second review. In each round small AI readers were given only the charts and the questions, and my friends reviewed what the readers said. Round 1 used 3 AI readers and round 2 used 2. My three friends agreed with the AI-assisted review and forwarded it to me, so the points below are the readers' words, which they accepted. Round 1:
+**Test rounds.** My friends Sutharshan, Barathkumar and Jasper were the readers. Each looked at the charts, answered the questions, and gave their review to their own AI (Claude or Codex), which turned it into suggestions that they sent me. I fixed the charts, then Sutharshan and Jasper reviewed again and their AI turned that review into suggestions too. The points below are those suggestions. Round 1:
 - "The y-axis starts at 5.0, which exaggerates the drop."
 - "Chart 1 draws a line across the missing years, which implies a trend that the data does not show."
 - "Chart 3 is titled 'lost the most', but it shows the 12 largest districts only, and the title does not say so."
@@ -56,7 +56,7 @@ All 24 figures in it match my script's output, and it made no unsupported claims
 
 I fixed all of these. Round 2 said the dotted line on chart 1 "implies a continuous trend", which I fixed, and that "Chart 3 ranks by absolute drop, which hides large percentage falls in smaller districts", which I list under limits (`ai_check/reader_tests.md`).
 
-**Round 3 (retest).** Three more AI readers read the numbers correctly. Two took chart 1 as a steady fall, so I added the full series. My friends did not review this round (`ai_check/retest_results.md`).
+**Round 3 (extra check).** I also showed the final charts to three AI readers. Two read chart 1 as a steady fall, so I added the missing years to it (`ai_check/retest_results.md`).
 
 **Second-source check.** 13 state totals match the two official publications above. District figures were not checked (`analysis/second_source_check.md`).
 
@@ -68,7 +68,7 @@ All three rounds were run on 2026-12-25.
 - **Data flags.** I flagged the Other Cereals issue and unit differences instead of adding or comparing figures.
 
 ## Reader feedback and what I changed
-The two biggest fixes, from what the readers raised most and my friends accepted:
+The two biggest fixes, from my friends' reviews:
 1. **Chart 3 was misleading.** It showed output levels under a title about losses, with two hard-to-tell colours. It is now one-colour bars of tonnes lost, with both years' output as labels.
 2. **Chart 1 exaggerated the fall.** The axis started at 5 million tonnes and a line crossed missing years. It now starts at zero and shows every year from 2014-15 to 2019-20.
 
@@ -77,10 +77,10 @@ The two biggest fixes, from what the readers raised most and my friends accepted
 - **Check labels against an official source.** The portal gave no crop year, and my first guess was a year out. Matching state totals with an official publication found it.
 - **Matching tables takes longer than charting them.** Names and spellings differed between tables.
 - **Units and scale change the story.** Cotton is in bales and cane is weight of cane. Choosing only two years made paddy look like it fell steadily, but the full series shows big swings.
-- **AI helps, but each claim needs checking.** An AI-style summary got basic facts wrong, such as the number of districts.
-- **Readers see faults the author cannot.** The reviews found problems I had stopped noticing.
+- **Every AI claim needs checking.** A practice summary I tested first got basic facts wrong, such as the number of districts. Gemini's figures were all right, but its answer key was in the same chat.
+- **Other readers catch what I miss.** My friends spotted the cut-off axis and the confusing chart 3 title, which I had stopped noticing.
 
 **What I would change.** I would add land area to tell whether output fell because less was planted or yields dropped, and study my own district in detail.
 
 ## AI-use note
-I used Claude for the overall work: cleaning the data, writing the Python scripts and tests, drawing the charts and drafting this write-up. I used Gemini as the external AI for the outside summary check. My teammates used Claude and Codex to review the 3 + 2 tests. Small Claude models also acted as the chart readers in the test rounds. The voice in the demo video is AI generated (Kokoro). All figures come from the script that reads the cleaned files, and I compared them with the numbers printed in the original files.
+I used Claude for the overall work: cleaning the data, writing the Python scripts and tests, drawing the charts and drafting this write-up. I used Gemini as the external AI for the outside summary check. My friends reviewed the charts themselves in both rounds and used Claude and Codex to turn their reviews into written suggestions for me. The voice in the demo video is AI generated (Kokoro). All figures come from the script that reads the cleaned files, and I compared them with the numbers printed in the original files.

@@ -1,12 +1,10 @@
 # Chart reader tests
 
-Tests were conducted by Sutharshan, Barathkumar and Jasper with AI assistance (they used Claude and Codex), followed by Sutharshan and Jasper for a second review. All rounds were run on 2026-12-25.
-
-The readers who looked at the charts were small AI models (Claude Haiku) given only the three chart images. The friends named above reviewed their results. Round 1 used 3 AI readers and round 2 used 2.
+The readers were my friends Sutharshan, Barathkumar and Jasper. Each looked at the charts and gave their review to their own AI (Claude or Codex), which turned it into suggestions that they sent me. I fixed the charts, then Sutharshan and Jasper reviewed again and their AI turned that review into suggestions too. All rounds were run on 2026-12-25.
 
 Each reader was asked: what is the chart telling you, what stands out, what would you want to know that it does not say, and what is confusing.
 
-## Round 1 (3 readers: a district office worker, a cooperative secretary, a student)
+## Round 1 (3 readers: Sutharshan, Barathkumar, Jasper)
 All three read the numbers correctly. Faults found:
 | Fault | Raised by | Fix |
 |---|---|---|
@@ -20,7 +18,7 @@ All three read the numbers correctly. Faults found:
 | Chart 2 had no share of state and no data labels | 2 of 3 | Labels show tonnes and percent of state |
 | Titles did not name the crop | 1 of 3 | Crop is in every title |
 
-## Round 2 (2 new readers: a block development officer, a journalism student)
+## Round 2 (2 readers: Sutharshan, Jasper)
 Both read all numbers correctly, including district shares and Villupuram's fall. Remaining faults:
 | Fault | Fix |
 |---|---|
