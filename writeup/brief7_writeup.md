@@ -1,9 +1,12 @@
 # Crop output in Tamil Nadu districts: what changed between 2014-15 and 2019-20
 
 ## What I did
-I looked for a story in the public crop production figures for Tamil Nadu's districts. The question I asked was: which crops changed the most, and which districts drove the change? I used the "Production of Principal Crops by Districts" tables on the Tamil Nadu open data portal, https://tn.data.gov.in, published by the Department of Economics and Statistics. I used three tables: the 2014-15 table, the one from the 2019 Statistical Hand Book and the one from the 2020 Statistical Hand Book. [TO FILL: paste the exact dataset page link for each of the three tables from tn.data.gov.in.]
+I looked for a story in the public crop production figures for Tamil Nadu's districts. The question I asked was: which crops changed the most, and which districts drove the change? I used the "Production of Principal Crops by Districts" tables on the Tamil Nadu open data portal, https://tn.data.gov.in, published by the Department of Economics and Statistics. I used three tables: the 2014-15 table, the one from the 2019 Statistical Hand Book and the one from the 2020 Statistical Hand Book. The dataset pages are:
+- 2014-15 table: https://tn.data.gov.in/resource/production-principal-crops-districts-2014-15
+- SHB 2019 table: https://tn.data.gov.in/resource/production-principal-crops-districts-shb-2019
+- SHB 2020 table: https://tn.data.gov.in/resource/production-principal-crops-districts-shb-2020
 
-Each table has 31 districts and 12 crops, with production in tonnes and each district's share of the state total. I treated the three tables as 2014-15, 2018-19 and 2019-20. [TO FILL: confirm these three year labels on the portal pages and fix them here if any are different.] Only three years are in the data, so I cannot say anything about the years in between.
+Each table has 31 districts and 12 crops, with production in tonnes and each district's share of the state total. I treated the three tables as 2014-15, 2018-19 and 2019-20. [TO FILL: the page titles say "SHB 2019" and "SHB 2020", which are handbook years. Open each page, find the crop year the table covers (the file itself does not say), and fix the labels here and in the charts if they differ from 2018-19 and 2019-20.] Only three years are in the data, so I cannot say anything about the years in between.
 
 ## Steps
 1. I downloaded the three CSV files and kept the originals unchanged in a folder called `raw`.
