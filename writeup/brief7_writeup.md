@@ -7,10 +7,10 @@ Each table has 31 districts and 12 crops, with production in tonnes and each dis
 
 ## Steps
 1. I downloaded the three CSV files and kept the originals unchanged in a folder called `raw`.
-2. I made cleaned copies. I made four district spellings match across the years (Thiruvallur and Tiruvallur, Thoothukkudi and Thoothukudi, The Nilgiris and Nilgiris, Thiruvarur and Tiruvarur). I moved the state total row away from the district rows. I shortened the column names and turned each table into one long table with a row for each year, district and crop. I wrote every change in a cleaning log.
+2. I made cleaned copies. I made four district spellings match across the years. I moved the state total row away from the district rows. I shortened the column names and turned each table into one long table with a row for each year, district and crop. I wrote every change in a cleaning log.
 3. I checked that the district figures add up to the state totals. They do, within 0.001 percent.
 4. I wrote a Python script that recalculates every number in this write-up and draws the three charts.
-5. I wrote six automatic tests. They check that every year has 31 districts, that no value is negative, that district sums equal state totals, that district names are the same in all years and that the chart numbers match the raw files.
+5. I wrote six automatic tests. They check district counts, negative values, district sums against state totals, district names and chart numbers against the raw files.
 
 ## Results
 Three findings came out of the data.
@@ -46,7 +46,6 @@ Three findings came out of the data.
 - Chart 3 ranks districts by tonnes lost, which puts large districts first. The data shows how much changed and not why. Rainfall, water supply, prices and mill closures would need other sources.
 - Units differ by crop. Cotton is counted in bales of 170 kg of lint and sugarcane is the weight of cane. They cannot be compared directly with grain.
 - In the 2019-20 table, "Other Cereals" seems to include maize already. Adding the two columns would count maize twice, so I did not add them.
-- Some 2019-20 pulse figures have decimals, so they may be calculated and not counted.
 
 ## Real test
 This part is for people outside my class and has not been done yet.
@@ -58,7 +57,7 @@ This part is for people outside my class and has not been done yet.
 
 I count it as a misread if the person says something the data does not support. Examples are saying paddy rose, reading chart 3 as total cane for the state and not for each district, or reading the cut axis in chart 1 as a fall to nearly zero. I will write down each misread word for word.
 
-**Second source for each finding.** Before I trust a finding I will check it against another source: the paddy trend against the state's Season and Crop Report or a news report of the same years, the sugarcane fall against the sugar mills' crushing figures or a state agriculture report, and the district shares against the district pages of the same handbook.
+**Second source for each finding.** Before I trust a finding I will check it against another source: the paddy trend against the state's Season and Crop Report, the sugarcane fall against sugar mill crushing figures, and the district shares against the same handbook's district pages.
 
 **Practice round with AI readers (done).** Before showing real people, I ran the same questions with 3 small AI readers and then 2 more after fixing the charts. They are not people and do not count as the real test. They found faults in the first charts, listed in `ai_check/reader_tests.md`, which I fixed.
 
@@ -85,7 +84,7 @@ After the people test I will list the changes I made because of their misreads.
 [TO FILL: what I changed for each of the two fixes.]
 
 ## What I learned and what I'd change
-What I learned from the data work: the three tables use different column names and spellings, so matching them took more time than the charts. Checking totals caught nothing wrong, but checking one table against another showed that the 2019-20 "Other Cereals" column means something different from the same column in other years.
+What I learned from the data work: the three tables use different column names and spellings, so matching them took more time than the charts. Checking one table against another showed that the 2019-20 "Other Cereals" column means something different from the same column in other years.
 
 What I would change: I would look for the years between 2014-15 and 2018-19, add land area so I can tell whether paddy and sugarcane fell because less was planted or because yields dropped, and look at my own district in detail.
 
