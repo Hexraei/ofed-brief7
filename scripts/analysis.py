@@ -31,7 +31,7 @@ def compute():
     n['cane_change_pct'] = (s[('2018-19', 'Sugarcane')] / s[('2014-15', 'Sugarcane')] - 1) * 100
     n['cane_top5_loss_share'] = sum(x[1] for x in n['cane_change'][:5]) / (s[('2018-19', 'Sugarcane')] - s[('2014-15', 'Sugarcane')]) * 100
     n['n_districts'] = {y: len(prod(y, 'Paddy')) for y in YEARS}
-    n['district_sum_vs_state_pct'] = {f'{y}|{c}': sum(prod(y, c).values()) / s[(y, c)] * 100 for y in YEARS for c in {r['crop'] for r in d}}
+    n['district_sum_vs_state_pct'] = {f'{y}|{c}': sum(prod(y, c).values()) / s[(y, c)] * 100 for y in YEARS for c in sorted({r['crop'] for r in d})}
     return n
 
 def charts(n):

@@ -1,30 +1,32 @@
-# Demo video script and shot list (target 2:30, limit 2 to 3 minutes)
+# Demo video script (about 2:40)
 
-Record the screen with your voice. About 300 spoken words plus your own lines, at a calm pace. Edit the lines marked [YOU] so they are true for you.
+Spoken text as it is in the video. The voice is Piper (AI generated, voice "ryan"). The video is built from real files and real command output, with a real screenshot of the portal page. It is not a live screen recording. If you record your own, keep the same order and use your own words where you can.
 
-## Before you record (5 minutes)
-- Open a terminal in `~/ofed-brief7` and run `clear`. Make the font large.
-- Open these in tabs or windows, in this order: `charts/1_paddy_state_by_year.png`, `charts/2_paddy_top10_2018-19.png`, `charts/3_sugarcane_biggest_losses.png`, `clean/cleaning_log.csv`, `ai_check/reader_tests.md`, `writeup/brief7_writeup.md`.
-- Close email, chat and anything private. Check no personal file names show in the file list.
-- Fill the [TO FILL] gaps in the write-up first, so you can show real people feedback and the outside AI check.
-- Do one dry run with a timer.
+Before recording your own version: fill the [TO FILL] gaps in the write-up, open the three charts, the cleaning log and the write-up in tabs, and close anything private.
 
-## Script and shots
+## 1. Title (0:00)
+This is my project for brief seven. I started with a simple question. Which crops changed the most in Tamil Nadu, and which districts were behind it?
 
-| Time | On screen | Say |
-|---|---|---|
-| 0:00 to 0:15 | Title: the write-up heading | "I looked at crop production in Tamil Nadu's districts to find a story. My question was: which crops changed the most between 2014-15 and 2018-19, and which districts drove it?" |
-| 0:15 to 0:35 | Browser on the three tn.data.gov.in dataset pages (links are in the write-up) | "The data is three tables from the Tamil Nadu open data portal, published by the Department of Economics and Statistics. Each has 31 districts and 12 crops. Only three years are available, so I cannot say anything about the years in between." |
-| 0:35 to 1:00 | Terminal: `ls raw clean`, then open `clean/cleaning_log.csv` | "I kept the original files untouched in raw. In clean I made district names match, moved the state total row out of the district rows, and logged every change. The log also flags problems I did not change, such as maize being counted twice in the 2018-19 Other Cereals column." |
-| 1:00 to 1:20 | Terminal: `python3 scripts/analysis.py`, then `python3 -m pytest -q scripts/test_analysis.py` | "One script recalculates every number and redraws the charts. Six tests check that district figures add up to the state totals, that no value is negative, and that the chart numbers match the raw files. All six pass." |
-| 1:20 to 1:40 | Chart 1 | "Finding one: paddy swings a lot. State output was 7.9 million tonnes in 2014-15 and 6.1 million in 2018-19, which is 23 percent lower. The official handbook fills in the years between: it fell to 3.6 million in 2016-17, then recovered to 7.3 million in 2019-20." |
-| 1:40 to 1:55 | Chart 2 | "Finding two: paddy is concentrated. The top 10 districts grow 75 percent. Thanjavur, Tiruvarur and Nagapattinam alone grow 31 percent." |
-| 1:55 to 2:15 | Chart 3 | "Finding three: sugarcane fell 39 percent. Villupuram alone lost 4.5 million tonnes, which is 41 percent of the whole fall." |
-| 2:15 to 2:35 | `ai_check/reader_tests.md`, then your outside AI summary and marking | "I tested the charts with real people and fixed what they misread. [YOU: name one real misread and the fix.] I also pasted the cleaned table into [YOU: ChatGPT or Gemini] and checked its summary: [YOU: how many numbers were right or wrong]." |
-| 2:35 to 2:50 | Write-up, AI-use note | "Claude, an AI assistant, helped me clean the data, write the code and tests, and draft this. I checked the figures against the original files. The code and write-up are in the public repo linked below." |
+## 2. The data, on the portal page
+The numbers come from the Tamil Nadu open data portal, from the Department of Economics and Statistics. I used three tables. Each one has 31 districts and 12 crops. The portal doesn't say which year each table covers, so I matched the state totals against two official publications. That showed my tables are 2014-15, 2017-18 and 2018-19. My first guess was a year out.
 
-## Notes
-- Say "thousand tonnes" and "percent" out loud, not symbols.
-- Do not say why output changed. The data does not show causes.
-- If you run long, cut the dataset pages shot first, then the tests shot.
-- Final frame: the repo link on screen for 3 seconds. Add it only after the repo is public.
+## 3. Cleaning, in the terminal
+The original files stay untouched in a folder called raw. In clean, I made the district spellings match, moved the state total row out of the district rows, and wrote down every change in a log. The log also lists things I did not change. In the 2018-19 table, for example, the Other Cereals column already seems to include maize, so I never add the two together.
+
+## 4. Code and tests, in the terminal
+One script recalculates every number and draws the charts. Seven tests check things like district counts, negative values, and whether the districts add up to the state totals. They all pass.
+
+## 5. Chart 1
+Here is paddy for the whole state. It was about 7.9 million tonnes in 2014-15 and 6.1 million in 2018-19, which is 23 percent lower. But the official handbook has the years in between, and they swing a lot. 2016-17 fell to 3.6 million tonnes, and 2019-20 was back up at 7.3 million. So I don't call this a steady fall.
+
+## 6. Chart 2
+Paddy comes from a few districts. In 2018-19, Thanjavur, Tiruvarur and Nagapattinam grew almost a third of it. The top ten grew three quarters.
+
+## 7. Chart 3
+Sugarcane fell 39 percent between 2014-15 and 2018-19. Villupuram alone lost about 4.5 million tonnes, which is 41 percent of the whole fall. Five districts make up 72 percent of it. Most of the drop came before 2017-18.
+
+## 8. Testing the charts and the AI check
+I had small AI readers look at the charts, three at first and two more after I fixed things. Sutharshan, Barathkumar and Jasper went through what the readers said, and Sutharshan and Jasper did the second review. The biggest complaints were that chart one started at five million, and that chart three showed output levels under a title about losses. I fixed both. Then I pasted the table into Gemini and checked its summary. All 24 numbers were right, but the answer key was in the same chat, so it wasn't a blind test.
+
+## 9. Close
+Claude helped me clean the data, write the code and draft the write-up, and this voice is AI generated too. Everything is in the public repo, including the limits of the data. Thanks for watching.
