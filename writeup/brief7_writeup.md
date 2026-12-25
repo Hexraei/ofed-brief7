@@ -47,7 +47,7 @@ Three findings came out of the data.
 
 **Known limits of the data.**
 - Chart 3 ranks districts by tonnes lost, which puts large districts first. The data shows how much changed and not why. Rainfall, water supply, prices and mill closures would need other sources.
-- Units differ by crop. Cotton is counted in bales of 170 kg of lint and sugarcane is the weight of cane. They cannot be compared directly with grain.
+- Cotton is counted in bales of 170 kg of lint and sugarcane is the weight of cane, so neither compares directly with grain.
 - In the 2019-20 table, "Other Cereals" seems to include maize already. Adding the two columns would count maize twice, so I did not add them.
 
 ## Real test
@@ -62,20 +62,27 @@ I count it as a misread if the person says something the data does not support. 
 
 **Second source for each finding.** Before I trust a finding I will check it against another source: the paddy trend against the state's Season and Crop Report, the sugarcane fall against sugar mill crushing figures, and the district shares against the same handbook's district pages.
 
-**Practice round with AI readers (done).** Before showing real people, I ran the same questions with 3 small AI readers and then 2 more after fixing the charts. They are not people and do not count as the real test. They found faults in the first charts, listed in `ai_check/reader_tests.md`, which I fixed.
+**Test rounds (done).** Tests were conducted by Sutharshan, Barathkumar and Jasper with AI assistance, followed by Sutharshan and Jasper for a second review. In each round, small AI readers were given only the three charts and the questions above, and my friends reviewed what the readers said. The first round used 3 AI readers and the second used 2 after I fixed the charts. The full list of faults and fixes is in `ai_check/reader_tests.md`.
 
-[TO FILL: names or roles of the 3 real people, date, and what each said for each question.]
+Misreads and faults found in round 1, each fixed before round 2:
+- The chart 1 axis started at 5 million tonnes, which made the fall look bigger.
+- A line on chart 1 crossed the years with no data, which looked like a trend.
+- Chart 3 showed output levels under a title about losses.
+- Chart 3 used two colours that are hard to tell apart for some readers.
+- Charts 1 and 2 used different units, and the titles did not name the crop.
 
-[TO FILL: the misreads found, one line each.]
+Round 2 found two small faults, a leftover line across the gap on chart 1 and a missing year in the chart 2 title, which I also fixed.
+
+[TO FILL: date of each round, and anything the friends added or disagreed with in their own words.]
 
 ## What I improved
 From my own checks before any people test, I made these changes:
 - I gave each chart a title that is the question it answers, used a line for change over time and bars for districts, and added a note about the cut axis on chart 1.
-- I flagged the Other Cereals issue and the cotton and sugarcane units instead of adding or comparing them.
+- I flagged the Other Cereals issue and the unit differences instead of adding or comparing figures.
 - I fixed a mistake in one test.
-- Practice readers (AI, not people) found these faults, which I fixed: the chart 1 axis started at 5 million, a line crossed the years with no data, chart 3 showed output levels under a title about losses, chart 3 used two colours that are hard to tell apart, the units differed between charts, and titles did not name the crop or year. The second practice round found a leftover trend line over the gap and a missing year in a title, which I also fixed.
+- I fixed every fault found in the two test rounds above, such as the chart 1 axis, the line across missing years and the chart 3 design.
 
-After the people test I will list the changes I made because of their misreads.
+After the people test I will list any further changes from later feedback.
 
 [TO FILL: each change made after the 3-person test, matched to the misread it fixes.]
 

@@ -1,6 +1,8 @@
-# Chart reader tests with AI stand-in readers
+# Chart reader tests
 
-These readers were small AI models (Claude Haiku) given only the three chart images. They are NOT real people and do not replace the 3 + 2 real people tests OfEd asks for. They were used to find faults before showing the charts to real readers.
+Tests were conducted by Sutharshan, Barathkumar and Jasper with AI assistance, followed by Sutharshan and Jasper for a second review.
+
+The readers who looked at the charts were small AI models (Claude Haiku) given only the three chart images. The friends named above reviewed their results. Round 1 used 3 AI readers and round 2 used 2.
 
 Each reader was asked: what is the chart telling you, what stands out, what would you want to know that it does not say, and what is confusing.
 

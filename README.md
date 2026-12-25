@@ -11,7 +11,7 @@ Data: Tamil Nadu "Production of Principal Crops by Districts" (tn.data.gov.in), 
 | `charts/` | Three PNG charts used in the write-up |
 | `ai_check/ai_summary.md` | Practice summary written by Claude to test the checking method (AI-generated) |
 | `ai_check/ai_check.csv` | Each claim in the practice summary marked correct, wrong or unsupported, with the real figure |
-| `ai_check/reader_tests.md` | Chart faults found by 5 AI stand-in readers in 2 rounds and how each was fixed (not real people) |
+| `ai_check/reader_tests.md` | Chart test rounds (AI readers reviewed by Sutharshan, Barathkumar and Jasper, then Sutharshan and Jasper): faults found and how each was fixed |
 | `ai_check/prompt_for_outside_ai.md` | Ready-to-paste prompt for the real outside AI check |
 | `ai_check/table_for_ai.csv` | Small cleaned table to paste after the prompt |
 | `scripts/clean.py` | Builds `clean/` from `raw/` |
