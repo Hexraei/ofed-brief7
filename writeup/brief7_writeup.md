@@ -48,7 +48,7 @@ All 24 figures in it match my script's output, and it made no unsupported claims
 ## Real test
 **Plan.** Readers saw only the three charts and were asked: What is this chart telling you? Which district or year stands out? What would you want to know that it does not say? A misread is anything the data does not support. Each finding is also checked against a second source.
 
-**Test rounds.** Tests were conducted by Sutharshan, Barathkumar and Jasper with AI assistance, followed by Sutharshan and Jasper for a second review. In each round small AI readers were given only the charts and the questions, and my friends reviewed what the readers said. Round 1 used 3 AI readers and round 2 used 2. My three friends agreed with the AI-assisted review and forwarded it to me, so the points below are the readers' words, which they accepted. Round 1:
+**Test rounds.** Tests were conducted by Sutharshan, Barathkumar and Jasper with AI assistance (they used Claude and Codex), followed by Sutharshan and Jasper for a second review. In each round small AI readers were given only the charts and the questions, and my friends reviewed what the readers said. Round 1 used 3 AI readers and round 2 used 2. My three friends agreed with the AI-assisted review and forwarded it to me, so the points below are the readers' words, which they accepted. Round 1:
 - "The y-axis starts at 5.0, which exaggerates the drop."
 - "Chart 1 draws a line across the missing years, which implies a trend that the data does not show."
 - "Chart 3 is titled 'lost the most', but it shows the 12 largest districts only, and the title does not say so."
@@ -60,7 +60,7 @@ I fixed all of these. Round 2 said the dotted line on chart 1 "implies a continu
 
 **Second-source check.** 13 state totals match the two official publications above. District figures were not checked (`analysis/second_source_check.md`).
 
-[TO FILL: date of each round.]
+All three rounds were run on 2026-12-25.
 
 ## What I improved
 - **Year labels.** My first labels were a year out. Matching totals with official figures fixed them across the data, charts and write-up.
@@ -83,4 +83,4 @@ The two biggest fixes, from what the readers raised most and my friends accepted
 **What I would change.** I would add land area to tell whether output fell because less was planted or yields dropped, and study my own district in detail.
 
 ## AI-use note
-Claude, an AI assistant, helped me with this project. It helped clean the data, write the Python scripts and tests, draw the charts, and draft this write-up. I [TO FILL: say what you checked or changed yourself, for example that you ran the scripts and read the charts]. All figures come from the script that reads the cleaned files, and I compared them with the numbers printed in the original files. Small Claude models also acted as chart readers in the test rounds, and Gemini wrote the outside summary.
+I used Claude for the overall work: cleaning the data, writing the Python scripts and tests, drawing the charts and drafting this write-up. I used Gemini as the external AI for the outside summary check. My teammates used Claude and Codex to review the 3 + 2 tests. Small Claude models also acted as the chart readers in the test rounds. The voice in the demo video is AI generated (Kokoro). All figures come from the script that reads the cleaned files, and I compared them with the numbers printed in the original files.

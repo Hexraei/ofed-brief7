@@ -1,6 +1,6 @@
 # Demo video script (about 2:40)
 
-Spoken text as it is in the video. The voice is Piper (AI generated, voice "ryan"). The video is built from real files and real command output, with a real screenshot of the portal page. It is not a live screen recording. If you record your own, keep the same order and use your own words where you can.
+Spoken text as it is in the video. The voice is Kokoro (AI generated, voice "af_heart"). The video is built from real files and real command output, with a real screenshot of the portal page. It is not a live screen recording. If you record your own, keep the same order and use your own words where you can.
 
 Before recording your own version: fill the [TO FILL] gaps in the write-up, open the three charts, the cleaning log and the write-up in tabs, and close anything private.
 
@@ -26,7 +26,7 @@ Paddy comes from a few districts. In 2018-19, Thanjavur, Tiruvarur and Nagapatti
 Sugarcane fell 39 percent between 2014-15 and 2018-19. Villupuram alone lost about 4.5 million tonnes, which is 41 percent of the whole fall. Five districts make up 72 percent of it. Most of the drop came before 2017-18.
 
 ## 8. Testing the charts and the AI check
-I had small AI readers look at the charts, three at first and two more after I fixed things. Sutharshan, Barathkumar and Jasper went through what the readers said, and Sutharshan and Jasper did the second review. The biggest complaints were that chart one started at five million, and that chart three showed output levels under a title about losses. I fixed both. Then I pasted the table into Gemini and checked its summary. All 24 numbers were right, but the answer key was in the same chat, so it wasn't a blind test.
+I had small AI readers look at the charts, three at first and two more after I fixed things. Sutharshan, Barathkumar and Jasper reviewed the results using Claude and Codex, and Sutharshan and Jasper did the second review. The biggest complaints were that chart one started at five million, and that chart three showed output levels under a title about losses. I fixed both. Then I pasted the table into Gemini and checked its summary. All 24 numbers were right, but the answer key was in the same chat, so it wasn't a blind test.
 
 ## 9. Close
-Claude helped me clean the data, write the code and draft the write-up, and this voice is AI generated too. Everything is in the public repo, including the limits of the data. Thanks for watching.
+I used Claude for the overall work, Gemini as the outside AI, and this voice is AI generated too. Everything is in the public repo, including the limits of the data. Thanks for watching.

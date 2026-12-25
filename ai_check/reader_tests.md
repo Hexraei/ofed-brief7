@@ -1,6 +1,6 @@
 # Chart reader tests
 
-Tests were conducted by Sutharshan, Barathkumar and Jasper with AI assistance, followed by Sutharshan and Jasper for a second review.
+Tests were conducted by Sutharshan, Barathkumar and Jasper with AI assistance (they used Claude and Codex), followed by Sutharshan and Jasper for a second review. All rounds were run on 2026-12-25.
 
 The readers who looked at the charts were small AI models (Claude Haiku) given only the three chart images. The friends named above reviewed their results. Round 1 used 3 AI readers and round 2 used 2.
 

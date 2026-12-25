@@ -22,7 +22,7 @@ Data: Tamil Nadu "Production of Principal Crops by Districts" (tn.data.gov.in), 
 | `analysis/numbers.json` | Every figure used in the charts and write-up |
 | `analysis/second_source_check.md` | State totals checked against two official publications (13 of 13 match); also confirms the year labels |
 | `analysis/comparison.md` | Raw-file figures against script figures; all matched |
-| `demo/demo_script.md` | Spoken script for the 2:43 demo video (AI voice, Piper). The video file `demo/brief7_demo.mp4` is kept out of git |
+| `demo/demo_script.md` | Spoken script for the 2:55 demo video (AI voice, Kokoro). The video file `demo/brief7_demo.mp4` is kept out of git |
 | `writeup/brief7_writeup.md` | Write-up under the 9 OfEd headings. Parts marked [TO FILL] need the real people tests, outside AI check and links |
 
 Run order: `scripts/clean.py`, then `scripts/analysis.py`, then the tests.
