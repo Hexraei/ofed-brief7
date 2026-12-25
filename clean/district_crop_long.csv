@@ -1,0 +1,1117 @@
+year,district,crop,production_tonnes,pct_of_state
+2014-15,Kancheepuram,Paddy,289904,3.6
+2014-15,Kancheepuram,Cholam,77,0
+2014-15,Kancheepuram,Cumbu,64,0
+2014-15,Kancheepuram,Ragi,815,0.2
+2014-15,Kancheepuram,Maize,22,0
+2014-15,Kancheepuram,Other Cereals,0,0
+2014-15,Kancheepuram,Total Cereals,290882,2.4
+2014-15,Kancheepuram,Total Pulses,2136,0.3
+2014-15,Kancheepuram,Groundnut,39932,4.3
+2014-15,Kancheepuram,Gingelly,1693,3.8
+2014-15,Kancheepuram,Sugarcane,197134,0.7
+2014-15,Kancheepuram,Cotton,22,0
+2014-15,Tiruvallur,Paddy,426203,5.4
+2014-15,Tiruvallur,Cholam,50,0
+2014-15,Tiruvallur,Cumbu,2333,1.3
+2014-15,Tiruvallur,Ragi,4990,1.4
+2014-15,Tiruvallur,Maize,4211,0.2
+2014-15,Tiruvallur,Other Cereals,0,0
+2014-15,Tiruvallur,Total Cereals,437787,3.6
+2014-15,Tiruvallur,Total Pulses,13726,1.8
+2014-15,Tiruvallur,Groundnut,33305,3.6
+2014-15,Tiruvallur,Gingelly,1276,2.9
+2014-15,Tiruvallur,Sugarcane,711579,2.5
+2014-15,Tiruvallur,Cotton,7,0
+2014-15,Cuddalore,Paddy,641958,8.1
+2014-15,Cuddalore,Cholam,213,0
+2014-15,Cuddalore,Cumbu,11099,6.3
+2014-15,Cuddalore,Ragi,498,0.1
+2014-15,Cuddalore,Maize,166934,6.3
+2014-15,Cuddalore,Other Cereals,2961,8.5
+2014-15,Cuddalore,Total Cereals,823663,6.8
+2014-15,Cuddalore,Total Pulses,74663,9.7
+2014-15,Cuddalore,Groundnut,53028,5.7
+2014-15,Cuddalore,Gingelly,3201,7.2
+2014-15,Cuddalore,Sugarcane,3307106,11.8
+2014-15,Cuddalore,Cotton,27045,4.5
+2014-15,Villupuram,Paddy,832585,10.5
+2014-15,Villupuram,Cholam,1711,0.2
+2014-15,Villupuram,Cumbu,48087,27.1
+2014-15,Villupuram,Ragi,18769,5.4
+2014-15,Villupuram,Maize,162702,6.1
+2014-15,Villupuram,Other Cereals,1088,3.1
+2014-15,Villupuram,Total Cereals,1064942,8.9
+2014-15,Villupuram,Total Pulses,80216,10.5
+2014-15,Villupuram,Groundnut,103260,11.2
+2014-15,Villupuram,Gingelly,8146,18.2
+2014-15,Villupuram,Sugarcane,9368212,33.3
+2014-15,Villupuram,Cotton,25640,4.3
+2014-15,Vellore,Paddy,194725,2.4
+2014-15,Vellore,Cholam,19612,2.3
+2014-15,Vellore,Cumbu,10062,5.7
+2014-15,Vellore,Ragi,35964,10.3
+2014-15,Vellore,Maize,41679,1.6
+2014-15,Vellore,Other Cereals,2070,5.9
+2014-15,Vellore,Total Cereals,304112,2.5
+2014-15,Vellore,Total Pulses,40325,5.3
+2014-15,Vellore,Groundnut,104423,11.3
+2014-15,Vellore,Gingelly,683,1.5
+2014-15,Vellore,Sugarcane,735960,2.6
+2014-15,Vellore,Cotton,23678,4
+2014-15,Tiruvannamalai,Paddy,439225,5.5
+2014-15,Tiruvannamalai,Cholam,1622,0.2
+2014-15,Tiruvannamalai,Cumbu,20036,11.3
+2014-15,Tiruvannamalai,Ragi,20159,5.8
+2014-15,Tiruvannamalai,Maize,13864,0.5
+2014-15,Tiruvannamalai,Other Cereals,10935,31.3
+2014-15,Tiruvannamalai,Total Cereals,505841,4.2
+2014-15,Tiruvannamalai,Total Pulses,20652,2.7
+2014-15,Tiruvannamalai,Groundnut,170478,18.4
+2014-15,Tiruvannamalai,Gingelly,2303,5.1
+2014-15,Tiruvannamalai,Sugarcane,2071637,7.4
+2014-15,Tiruvannamalai,Cotton,1087,0.2
+2014-15,Salem,Paddy,102748,1.3
+2014-15,Salem,Cholam,85010,9.8
+2014-15,Salem,Cumbu,2282,1.3
+2014-15,Salem,Ragi,43633,12.5
+2014-15,Salem,Maize,376544,14.2
+2014-15,Salem,Other Cereals,2754,7.9
+2014-15,Salem,Total Cereals,612971,5.1
+2014-15,Salem,Total Pulses,40832,5.3
+2014-15,Salem,Groundnut,49615,5.4
+2014-15,Salem,Gingelly,2096,4.7
+2014-15,Salem,Sugarcane,927786,3.3
+2014-15,Salem,Cotton,58479,9.8
+2014-15,Namakkal,Paddy,53325,0.7
+2014-15,Namakkal,Cholam,160096,18.4
+2014-15,Namakkal,Cumbu,849,0.5
+2014-15,Namakkal,Ragi,1223,0.3
+2014-15,Namakkal,Maize,91371,3.5
+2014-15,Namakkal,Other Cereals,346,1
+2014-15,Namakkal,Total Cereals,307210,2.6
+2014-15,Namakkal,Total Pulses,11658,1.5
+2014-15,Namakkal,Groundnut,62632,6.8
+2014-15,Namakkal,Gingelly,900,2
+2014-15,Namakkal,Sugarcane,2124130,7.6
+2014-15,Namakkal,Cotton,5598,0.9
+2014-15,Dharmapuri,Paddy,95163,1.2
+2014-15,Dharmapuri,Cholam,45461,5.2
+2014-15,Dharmapuri,Cumbu,2758,1.6
+2014-15,Dharmapuri,Ragi,81810,23.4
+2014-15,Dharmapuri,Maize,92302,3.5
+2014-15,Dharmapuri,Other Cereals,9375,26.8
+2014-15,Dharmapuri,Total Cereals,326869,2.7
+2014-15,Dharmapuri,Total Pulses,46325,6
+2014-15,Dharmapuri,Groundnut,23534,2.5
+2014-15,Dharmapuri,Gingelly,58,0.1
+2014-15,Dharmapuri,Sugarcane,494643,1.8
+2014-15,Dharmapuri,Cotton,39744,6.6
+2014-15,Krishnagiri,Paddy,94094,1.2
+2014-15,Krishnagiri,Cholam,9194,1.1
+2014-15,Krishnagiri,Cumbu,813,0.5
+2014-15,Krishnagiri,Ragi,123467,35.3
+2014-15,Krishnagiri,Maize,35613,1.3
+2014-15,Krishnagiri,Other Cereals,464,1.3
+2014-15,Krishnagiri,Total Cereals,263645,2.2
+2014-15,Krishnagiri,Total Pulses,38909,5.1
+2014-15,Krishnagiri,Groundnut,26131,2.8
+2014-15,Krishnagiri,Gingelly,231,0.5
+2014-15,Krishnagiri,Sugarcane,46102,0.2
+2014-15,Krishnagiri,Cotton,13681,2.3
+2014-15,Coimbatore,Paddy,9969,0.1
+2014-15,Coimbatore,Cholam,37454,4.3
+2014-15,Coimbatore,Cumbu,305,0.2
+2014-15,Coimbatore,Ragi,34,0
+2014-15,Coimbatore,Maize,37337,1.4
+2014-15,Coimbatore,Other Cereals,9,0
+2014-15,Coimbatore,Total Cereals,85108,0.7
+2014-15,Coimbatore,Total Pulses,7278,0.9
+2014-15,Coimbatore,Groundnut,9920,1.1
+2014-15,Coimbatore,Gingelly,175,0.4
+2014-15,Coimbatore,Sugarcane,120459,0.4
+2014-15,Coimbatore,Cotton,1370,0.2
+2014-15,Tiruppur,Paddy,61916,0.8
+2014-15,Tiruppur,Cholam,11147,1.3
+2014-15,Tiruppur,Cumbu,175,0.1
+2014-15,Tiruppur,Ragi,0,0
+2014-15,Tiruppur,Maize,159459,6
+2014-15,Tiruppur,Other Cereals,0,0
+2014-15,Tiruppur,Total Cereals,232697,1.9
+2014-15,Tiruppur,Total Pulses,12248,1.6
+2014-15,Tiruppur,Groundnut,17585,1.9
+2014-15,Tiruppur,Gingelly,1277,2.9
+2014-15,Tiruppur,Sugarcane,308628,1.1
+2014-15,Tiruppur,Cotton,2829,0.5
+2014-15,Erode,Paddy,176997,2.2
+2014-15,Erode,Cholam,0,0
+2014-15,Erode,Cumbu,300,0.2
+2014-15,Erode,Ragi,13439,3.8
+2014-15,Erode,Maize,131136,5
+2014-15,Erode,Other Cereals,20,0.1
+2014-15,Erode,Total Cereals,321892,2.7
+2014-15,Erode,Total Pulses,5114,0.7
+2014-15,Erode,Groundnut,37903,4.1
+2014-15,Erode,Gingelly,6159,13.8
+2014-15,Erode,Sugarcane,2336734,8.3
+2014-15,Erode,Cotton,3755,0.6
+2014-15,Tiruchirappalli,Paddy,240199,3
+2014-15,Tiruchirappalli,Cholam,55740,6.4
+2014-15,Tiruchirappalli,Cumbu,2251,1.3
+2014-15,Tiruchirappalli,Ragi,38,0
+2014-15,Tiruchirappalli,Maize,78153,3
+2014-15,Tiruchirappalli,Other Cereals,7,0
+2014-15,Tiruchirappalli,Total Cereals,376388,3.1
+2014-15,Tiruchirappalli,Total Pulses,11534,1.5
+2014-15,Tiruchirappalli,Groundnut,21033,2.3
+2014-15,Tiruchirappalli,Gingelly,1401,3.1
+2014-15,Tiruchirappalli,Sugarcane,254760,0.9
+2014-15,Tiruchirappalli,Cotton,29467,4.9
+2014-15,Karur,Paddy,68608,0.9
+2014-15,Karur,Cholam,47497,5.5
+2014-15,Karur,Cumbu,864,0.5
+2014-15,Karur,Ragi,481,0.1
+2014-15,Karur,Maize,18884,0.7
+2014-15,Karur,Other Cereals,90,0.3
+2014-15,Karur,Total Cereals,136424,1.1
+2014-15,Karur,Total Pulses,12842,1.7
+2014-15,Karur,Groundnut,11331,1.2
+2014-15,Karur,Gingelly,3555,7.9
+2014-15,Karur,Sugarcane,253758,0.9
+2014-15,Karur,Cotton,461,0.1
+2014-15,Perambalur,Paddy,43431,0.5
+2014-15,Perambalur,Cholam,3646,0.4
+2014-15,Perambalur,Cumbu,307,0.2
+2014-15,Perambalur,Ragi,23,0
+2014-15,Perambalur,Maize,406227,15.3
+2014-15,Perambalur,Other Cereals,73,0.2
+2014-15,Perambalur,Total Cereals,453707,3.8
+2014-15,Perambalur,Total Pulses,2358,0.3
+2014-15,Perambalur,Groundnut,3653,0.4
+2014-15,Perambalur,Gingelly,309,0.7
+2014-15,Perambalur,Sugarcane,557595,2
+2014-15,Perambalur,Cotton,153359,25.6
+2014-15,Ariyalur,Paddy,116239,1.5
+2014-15,Ariyalur,Cholam,2003,0.2
+2014-15,Ariyalur,Cumbu,2353,1.3
+2014-15,Ariyalur,Ragi,136,0
+2014-15,Ariyalur,Maize,142735,5.4
+2014-15,Ariyalur,Other Cereals,579,1.7
+2014-15,Ariyalur,Total Cereals,264045,2.2
+2014-15,Ariyalur,Total Pulses,4187,0.5
+2014-15,Ariyalur,Groundnut,38313,4.1
+2014-15,Ariyalur,Gingelly,717,1.6
+2014-15,Ariyalur,Sugarcane,784134,2.8
+2014-15,Ariyalur,Cotton,44668,7.5
+2014-15,Pudukkottai,Paddy,279126,3.5
+2014-15,Pudukkottai,Cholam,853,0.1
+2014-15,Pudukkottai,Cumbu,6,0
+2014-15,Pudukkottai,Ragi,124,0
+2014-15,Pudukkottai,Maize,45361,1.7
+2014-15,Pudukkottai,Other Cereals,138,0.4
+2014-15,Pudukkottai,Total Cereals,325608,2.7
+2014-15,Pudukkottai,Total Pulses,4861,0.6
+2014-15,Pudukkottai,Groundnut,19627,2.1
+2014-15,Pudukkottai,Gingelly,628,1.4
+2014-15,Pudukkottai,Sugarcane,542695,1.9
+2014-15,Pudukkottai,Cotton,157,0
+2014-15,Thanjavur,Paddy,696193,8.8
+2014-15,Thanjavur,Cholam,0,0
+2014-15,Thanjavur,Cumbu,0,0
+2014-15,Thanjavur,Ragi,0,0
+2014-15,Thanjavur,Maize,10552,0.4
+2014-15,Thanjavur,Other Cereals,0,0
+2014-15,Thanjavur,Total Cereals,706745,5.9
+2014-15,Thanjavur,Total Pulses,12135,1.6
+2014-15,Thanjavur,Groundnut,15336,1.7
+2014-15,Thanjavur,Gingelly,3827,8.6
+2014-15,Thanjavur,Sugarcane,1008859,3.6
+2014-15,Thanjavur,Cotton,6949,1.2
+2014-15,Tiruvarur,Paddy,852925,10.7
+2014-15,Tiruvarur,Cholam,0,0
+2014-15,Tiruvarur,Cumbu,0,0
+2014-15,Tiruvarur,Ragi,0,0
+2014-15,Tiruvarur,Maize,0,0
+2014-15,Tiruvarur,Other Cereals,0,0
+2014-15,Tiruvarur,Total Cereals,852925,7.1
+2014-15,Tiruvarur,Total Pulses,90180,11.8
+2014-15,Tiruvarur,Groundnut,8210,0.9
+2014-15,Tiruvarur,Gingelly,109,0.2
+2014-15,Tiruvarur,Sugarcane,62045,0.2
+2014-15,Tiruvarur,Cotton,10875,1.8
+2014-15,Nagapattinam,Paddy,579962,7.3
+2014-15,Nagapattinam,Cholam,0,0
+2014-15,Nagapattinam,Cumbu,19,0
+2014-15,Nagapattinam,Ragi,0,0
+2014-15,Nagapattinam,Maize,217,0
+2014-15,Nagapattinam,Other Cereals,0,0
+2014-15,Nagapattinam,Total Cereals,580198,4.8
+2014-15,Nagapattinam,Total Pulses,51577,6.7
+2014-15,Nagapattinam,Groundnut,5206,0.6
+2014-15,Nagapattinam,Gingelly,181,0.4
+2014-15,Nagapattinam,Sugarcane,225455,0.8
+2014-15,Nagapattinam,Cotton,7130,1.2
+2014-15,Madurai,Paddy,197498,2.5
+2014-15,Madurai,Cholam,39497,4.5
+2014-15,Madurai,Cumbu,5640,3.2
+2014-15,Madurai,Ragi,43,0
+2014-15,Madurai,Maize,52247,2
+2014-15,Madurai,Other Cereals,1957,5.6
+2014-15,Madurai,Total Cereals,296882,2.5
+2014-15,Madurai,Total Pulses,7155,0.9
+2014-15,Madurai,Groundnut,5456,0.6
+2014-15,Madurai,Gingelly,685,1.5
+2014-15,Madurai,Sugarcane,222341,0.8
+2014-15,Madurai,Cotton,9825,1.6
+2014-15,Theni,Paddy,71903,0.9
+2014-15,Theni,Cholam,36899,4.2
+2014-15,Theni,Cumbu,5002,2.8
+2014-15,Theni,Ragi,82,0
+2014-15,Theni,Maize,78194,3
+2014-15,Theni,Other Cereals,59,0.2
+2014-15,Theni,Total Cereals,192139,1.6
+2014-15,Theni,Total Pulses,10276,1.3
+2014-15,Theni,Groundnut,6644,0.7
+2014-15,Theni,Gingelly,1192,2.7
+2014-15,Theni,Sugarcane,457012,1.6
+2014-15,Theni,Cotton,12194,2
+2014-15,Dindigul,Paddy,70676,0.9
+2014-15,Dindigul,Cholam,166362,19.1
+2014-15,Dindigul,Cumbu,3670,2.1
+2014-15,Dindigul,Ragi,158,0
+2014-15,Dindigul,Maize,180576,6.8
+2014-15,Dindigul,Other Cereals,33,0.1
+2014-15,Dindigul,Total Cereals,421475,3.5
+2014-15,Dindigul,Total Pulses,18735,2.4
+2014-15,Dindigul,Groundnut,31017,3.4
+2014-15,Dindigul,Gingelly,415,0.9
+2014-15,Dindigul,Sugarcane,158893,0.6
+2014-15,Dindigul,Cotton,26260,4.4
+2014-15,Ramanathapuram,Paddy,423162,5.3
+2014-15,Ramanathapuram,Cholam,7939,0.9
+2014-15,Ramanathapuram,Cumbu,4378,2.5
+2014-15,Ramanathapuram,Ragi,1517,0.4
+2014-15,Ramanathapuram,Maize,4987,0.2
+2014-15,Ramanathapuram,Other Cereals,600,1.7
+2014-15,Ramanathapuram,Total Cereals,442583,3.7
+2014-15,Ramanathapuram,Total Pulses,2973,0.4
+2014-15,Ramanathapuram,Groundnut,7004,0.8
+2014-15,Ramanathapuram,Gingelly,479,1.1
+2014-15,Ramanathapuram,Sugarcane,26057,0.1
+2014-15,Ramanathapuram,Cotton,3055,0.5
+2014-15,Virudhunagar,Paddy,81406,1
+2014-15,Virudhunagar,Cholam,63313,7.3
+2014-15,Virudhunagar,Cumbu,16705,9.4
+2014-15,Virudhunagar,Ragi,612,0.2
+2014-15,Virudhunagar,Maize,148724,5.6
+2014-15,Virudhunagar,Other Cereals,923,2.6
+2014-15,Virudhunagar,Total Cereals,311683,2.6
+2014-15,Virudhunagar,Total Pulses,8600,1.1
+2014-15,Virudhunagar,Groundnut,9327,1
+2014-15,Virudhunagar,Gingelly,1953,4.4
+2014-15,Virudhunagar,Sugarcane,229469,0.8
+2014-15,Virudhunagar,Cotton,30410,5.1
+2014-15,Sivaganga,Paddy,224876,2.8
+2014-15,Sivaganga,Cholam,753,0.1
+2014-15,Sivaganga,Cumbu,137,0.1
+2014-15,Sivaganga,Ragi,1062,0.3
+2014-15,Sivaganga,Maize,1869,0.1
+2014-15,Sivaganga,Other Cereals,32,0.1
+2014-15,Sivaganga,Total Cereals,228729,1.9
+2014-15,Sivaganga,Total Pulses,1236,0.2
+2014-15,Sivaganga,Groundnut,3131,0.3
+2014-15,Sivaganga,Gingelly,173,0.4
+2014-15,Sivaganga,Sugarcane,339558,1.2
+2014-15,Sivaganga,Cotton,1703,0.3
+2014-15,Tirunelveli,Paddy,433217,5.4
+2014-15,Tirunelveli,Cholam,10098,1.2
+2014-15,Tirunelveli,Cumbu,556,0.3
+2014-15,Tirunelveli,Ragi,408,0.1
+2014-15,Tirunelveli,Maize,85049,3.2
+2014-15,Tirunelveli,Other Cereals,126,0.4
+2014-15,Tirunelveli,Total Cereals,529454,4.4
+2014-15,Tirunelveli,Total Pulses,55655,7.3
+2014-15,Tirunelveli,Groundnut,5605,0.6
+2014-15,Tirunelveli,Gingelly,681,1.5
+2014-15,Tirunelveli,Sugarcane,209151,0.7
+2014-15,Tirunelveli,Cotton,24024,4
+2014-15,Thoothukudi,Paddy,84111,1.1
+2014-15,Thoothukudi,Cholam,62685,7.2
+2014-15,Thoothukudi,Cumbu,36519,20.6
+2014-15,Thoothukudi,Ragi,143,0
+2014-15,Thoothukudi,Maize,80622,3
+2014-15,Thoothukudi,Other Cereals,282,0.8
+2014-15,Thoothukudi,Total Cereals,264362,2.2
+2014-15,Thoothukudi,Total Pulses,77373,10.1
+2014-15,Thoothukudi,Groundnut,2503,0.3
+2014-15,Thoothukudi,Gingelly,245,0.5
+2014-15,Thoothukudi,Sugarcane,10465,0
+2014-15,Thoothukudi,Cotton,35450,5.9
+2014-15,Nilgiris,Paddy,150,0
+2014-15,Nilgiris,Cholam,0,0
+2014-15,Nilgiris,Cumbu,0,0
+2014-15,Nilgiris,Ragi,0,0
+2014-15,Nilgiris,Maize,0,0
+2014-15,Nilgiris,Other Cereals,2,0
+2014-15,Nilgiris,Total Cereals,152,0
+2014-15,Nilgiris,Total Pulses,0,0
+2014-15,Nilgiris,Groundnut,1,0
+2014-15,Nilgiris,Gingelly,0,0
+2014-15,Nilgiris,Sugarcane,427,0
+2014-15,Nilgiris,Cotton,17,0
+2014-15,Kanniyakumari,Paddy,66943,0.8
+2014-15,Kanniyakumari,Cholam,8,0
+2014-15,Kanniyakumari,Cumbu,0,0
+2014-15,Kanniyakumari,Ragi,0,0
+2014-15,Kanniyakumari,Maize,180,0
+2014-15,Kanniyakumari,Other Cereals,0,0
+2014-15,Kanniyakumari,Total Cereals,67131,0.6
+2014-15,Kanniyakumari,Total Pulses,1205,0.2
+2014-15,Kanniyakumari,Groundnut,39,0
+2014-15,Kanniyakumari,Gingelly,0,0
+2014-15,Kanniyakumari,Sugarcane,0,0
+2014-15,Kanniyakumari,Cotton,0,0
+2018-19,Kancheepuram,Paddy,394576,5.9
+2018-19,Kancheepuram,Cholam,7,0
+2018-19,Kancheepuram,Cumbu,95,0.07
+2018-19,Kancheepuram,Ragi,690,0.21
+2018-19,Kancheepuram,Maize,0,0
+2018-19,Kancheepuram,Other Cereals,0,0
+2018-19,Kancheepuram,Total Cereals,395368,3.89
+2018-19,Kancheepuram,Total Pulses,1959,0.35
+2018-19,Kancheepuram,Groundnut,39238,3.89
+2018-19,Kancheepuram,Gingelly,446,1.93
+2018-19,Kancheepuram,Sugarcane,165768,0.97
+2018-19,Kancheepuram,Cotton,0,0
+2018-19,Tiruvallur,Paddy,412852,6.2
+2018-19,Tiruvallur,Cholam,41,0.01
+2018-19,Tiruvallur,Cumbu,1665,1.16
+2018-19,Tiruvallur,Ragi,1381,0.43
+2018-19,Tiruvallur,Maize,40,0
+2018-19,Tiruvallur,Other Cereals,0,0
+2018-19,Tiruvallur,Total Cereals,415979,4.1
+2018-19,Tiruvallur,Total Pulses,7193,1.29
+2018-19,Tiruvallur,Groundnut,33992,3.37
+2018-19,Tiruvallur,Gingelly,542,2.35
+2018-19,Tiruvallur,Sugarcane,548844,3.2
+2018-19,Tiruvallur,Cotton,0,0
+2018-19,Cuddalore,Paddy,564541,8.5
+2018-19,Cuddalore,Cholam,19,0
+2018-19,Cuddalore,Cumbu,19882,13.84
+2018-19,Cuddalore,Ragi,698,0.22
+2018-19,Cuddalore,Maize,123524,4.77
+2018-19,Cuddalore,Other Cereals,2494,0
+2018-19,Cuddalore,Total Cereals,711158,7
+2018-19,Cuddalore,Total Pulses,51091,9.18
+2018-19,Cuddalore,Groundnut,74384,7.38
+2018-19,Cuddalore,Gingelly,1708,7.4
+2018-19,Cuddalore,Sugarcane,2105058,12.28
+2018-19,Cuddalore,Cotton,17683,4.03
+2018-19,Villupuram,Paddy,703285,10.6
+2018-19,Villupuram,Cholam,1815,0.42
+2018-19,Villupuram,Cumbu,62643,43.63
+2018-19,Villupuram,Ragi,6949,2.16
+2018-19,Villupuram,Maize,161903,6.25
+2018-19,Villupuram,Other Cereals,621,0.12
+2018-19,Villupuram,Total Cereals,937216,9.22
+2018-19,Villupuram,Total Pulses,79072,14.2
+2018-19,Villupuram,Groundnut,117420,11.67
+2018-19,Villupuram,Gingelly,3375,14.63
+2018-19,Villupuram,Sugarcane,5258752,30.67
+2018-19,Villupuram,Cotton,19920,4.54
+2018-19,Vellore,Paddy,255173,3.8
+2018-19,Vellore,Cholam,7330,1.7
+2018-19,Vellore,Cumbu,3541,2.47
+2018-19,Vellore,Ragi,23974,7.46
+2018-19,Vellore,Maize,28349,1.09
+2018-19,Vellore,Other Cereals,1797,0
+2018-19,Vellore,Total Cereals,320164,3.15
+2018-19,Vellore,Total Pulses,23329,4.19
+2018-19,Vellore,Groundnut,78563,7.8
+2018-19,Vellore,Gingelly,112,0.49
+2018-19,Vellore,Sugarcane,466069,2.72
+2018-19,Vellore,Cotton,18687,4.26
+2018-19,Tiruvannamalai,Paddy,704247,10.6
+2018-19,Tiruvannamalai,Cholam,761,0.18
+2018-19,Tiruvannamalai,Cumbu,13906,9.69
+2018-19,Tiruvannamalai,Ragi,18572,5.78
+2018-19,Tiruvannamalai,Maize,15481,0.6
+2018-19,Tiruvannamalai,Other Cereals,7264,0.14
+2018-19,Tiruvannamalai,Total Cereals,760231,7.48
+2018-19,Tiruvannamalai,Total Pulses,21749,3.91
+2018-19,Tiruvannamalai,Groundnut,201951,20.06
+2018-19,Tiruvannamalai,Gingelly,1261,5.47
+2018-19,Tiruvannamalai,Sugarcane,2055841,11.98
+2018-19,Tiruvannamalai,Cotton,1395,0.32
+2018-19,Salem,Paddy,94735,1.4
+2018-19,Salem,Cholam,52509,12.19
+2018-19,Salem,Cumbu,1161,0.81
+2018-19,Salem,Ragi,25625,7.97
+2018-19,Salem,Maize,328170,12.66
+2018-19,Salem,Other Cereals,1551,2.98
+2018-19,Salem,Total Cereals,503751,4.96
+2018-19,Salem,Total Pulses,40543,7.28
+2018-19,Salem,Groundnut,47333,4.7
+2018-19,Salem,Gingelly,1065,4.62
+2018-19,Salem,Sugarcane,559400,3.26
+2018-19,Salem,Cotton,47575,10.85
+2018-19,Namakkal,Paddy,40441,0.6
+2018-19,Namakkal,Cholam,40588,9.42
+2018-19,Namakkal,Cumbu,542,0.38
+2018-19,Namakkal,Ragi,1977,0.62
+2018-19,Namakkal,Maize,63312,2.44
+2018-19,Namakkal,Other Cereals,720,0
+2018-19,Namakkal,Total Cereals,147580,1.45
+2018-19,Namakkal,Total Pulses,6843,1.23
+2018-19,Namakkal,Groundnut,65563,6.51
+2018-19,Namakkal,Gingelly,1345,5.83
+2018-19,Namakkal,Sugarcane,1023732,5.97
+2018-19,Namakkal,Cotton,5670,1.29
+2018-19,Dharmapuri,Paddy,107211,1.6
+2018-19,Dharmapuri,Cholam,34911,8.11
+2018-19,Dharmapuri,Cumbu,514,0.36
+2018-19,Dharmapuri,Ragi,62301,19.39
+2018-19,Dharmapuri,Maize,57461,2.22
+2018-19,Dharmapuri,Other Cereals,6504,0.01
+2018-19,Dharmapuri,Total Cereals,268902,2.65
+2018-19,Dharmapuri,Total Pulses,39482,7.1
+2018-19,Dharmapuri,Groundnut,33486,3.32
+2018-19,Dharmapuri,Gingelly,151,0.65
+2018-19,Dharmapuri,Sugarcane,592641,3.45
+2018-19,Dharmapuri,Cotton,40077,9.14
+2018-19,Krishnagiri,Paddy,118038,1.8
+2018-19,Krishnagiri,Cholam,7108,1.65
+2018-19,Krishnagiri,Cumbu,1463,1.02
+2018-19,Krishnagiri,Ragi,160446,49.94
+2018-19,Krishnagiri,Maize,26781,1.03
+2018-19,Krishnagiri,Other Cereals,1165,0
+2018-19,Krishnagiri,Total Cereals,315001,3.1
+2018-19,Krishnagiri,Total Pulses,32380,5.82
+2018-19,Krishnagiri,Groundnut,32621,3.24
+2018-19,Krishnagiri,Gingelly,159,0.69
+2018-19,Krishnagiri,Sugarcane,53943,0.31
+2018-19,Krishnagiri,Cotton,8722,1.99
+2018-19,Coimbatore,Paddy,2326,0
+2018-19,Coimbatore,Cholam,17551,4.08
+2018-19,Coimbatore,Cumbu,457,0.32
+2018-19,Coimbatore,Ragi,21,0.01
+2018-19,Coimbatore,Maize,30417,1.17
+2018-19,Coimbatore,Other Cereals,9,0.05
+2018-19,Coimbatore,Total Cereals,50781,0.5
+2018-19,Coimbatore,Total Pulses,5704,1.03
+2018-19,Coimbatore,Groundnut,7194,0.71
+2018-19,Coimbatore,Gingelly,88,0.38
+2018-19,Coimbatore,Sugarcane,40027,0.23
+2018-19,Coimbatore,Cotton,1110,0.25
+2018-19,Tiruppur,Paddy,42754,0.6
+2018-19,Tiruppur,Cholam,10515,2.44
+2018-19,Tiruppur,Cumbu,861,0.6
+2018-19,Tiruppur,Ragi,0,0
+2018-19,Tiruppur,Maize,206603,7.97
+2018-19,Tiruppur,Other Cereals,9,0.08
+2018-19,Tiruppur,Total Cereals,260742,2.57
+2018-19,Tiruppur,Total Pulses,11910,2.14
+2018-19,Tiruppur,Groundnut,20625,2.05
+2018-19,Tiruppur,Gingelly,634,2.75
+2018-19,Tiruppur,Sugarcane,156384,0.91
+2018-19,Tiruppur,Cotton,2136,0.49
+2018-19,Erode,Paddy,54457,0.8
+2018-19,Erode,Cholam,135,0.03
+2018-19,Erode,Cumbu,599,0.42
+2018-19,Erode,Ragi,16028,4.99
+2018-19,Erode,Maize,121425,4.69
+2018-19,Erode,Other Cereals,31,0.1
+2018-19,Erode,Total Cereals,192675,1.9
+2018-19,Erode,Total Pulses,4591,0.83
+2018-19,Erode,Groundnut,45304,4.5
+2018-19,Erode,Gingelly,4202,18.22
+2018-19,Erode,Sugarcane,1061234,6.19
+2018-19,Erode,Cotton,1781,0.41
+2018-19,Tiruchirappalli,Paddy,238334,3.6
+2018-19,Tiruchirappalli,Cholam,66003,15.33
+2018-19,Tiruchirappalli,Cumbu,1300,0.91
+2018-19,Tiruchirappalli,Ragi,18,0.01
+2018-19,Tiruchirappalli,Maize,124835,4.82
+2018-19,Tiruchirappalli,Other Cereals,8,0
+2018-19,Tiruchirappalli,Total Cereals,430498,4.24
+2018-19,Tiruchirappalli,Total Pulses,10850,1.95
+2018-19,Tiruchirappalli,Groundnut,29188,2.9
+2018-19,Tiruchirappalli,Gingelly,1025,4.45
+2018-19,Tiruchirappalli,Sugarcane,149511,0.87
+2018-19,Tiruchirappalli,Cotton,30037,6.85
+2018-19,Karur,Paddy,42358,0.6
+2018-19,Karur,Cholam,4551,1.06
+2018-19,Karur,Cumbu,997,0.69
+2018-19,Karur,Ragi,56,0.02
+2018-19,Karur,Maize,14446,0.56
+2018-19,Karur,Other Cereals,7,0
+2018-19,Karur,Total Cereals,62415,0.61
+2018-19,Karur,Total Pulses,6267,1.13
+2018-19,Karur,Groundnut,7958,0.79
+2018-19,Karur,Gingelly,2213,9.6
+2018-19,Karur,Sugarcane,78018,0.45
+2018-19,Karur,Cotton,678,0.15
+2018-19,Perambalur,Paddy,45023,0.7
+2018-19,Perambalur,Cholam,955,0.22
+2018-19,Perambalur,Cumbu,200,0.14
+2018-19,Perambalur,Ragi,7,0
+2018-19,Perambalur,Maize,443845,17.13
+2018-19,Perambalur,Other Cereals,243,0
+2018-19,Perambalur,Total Cereals,490273,4.83
+2018-19,Perambalur,Total Pulses,1161,0.21
+2018-19,Perambalur,Groundnut,4580,0.45
+2018-19,Perambalur,Gingelly,216,0.94
+2018-19,Perambalur,Sugarcane,350398,2.04
+2018-19,Perambalur,Cotton,86949,19.82
+2018-19,Ariyalur,Paddy,99223,1.5
+2018-19,Ariyalur,Cholam,287,0.07
+2018-19,Ariyalur,Cumbu,3497,2.44
+2018-19,Ariyalur,Ragi,88,0.03
+2018-19,Ariyalur,Maize,127902,4.94
+2018-19,Ariyalur,Other Cereals,252,0
+2018-19,Ariyalur,Total Cereals,231249,2.28
+2018-19,Ariyalur,Total Pulses,4580,0.82
+2018-19,Ariyalur,Groundnut,38232,3.79
+2018-19,Ariyalur,Gingelly,392,1.7
+2018-19,Ariyalur,Sugarcane,428832,2.5
+2018-19,Ariyalur,Cotton,31138,7.1
+2018-19,Pudukkottai,Paddy,171646,2.6
+2018-19,Pudukkottai,Cholam,60,0.01
+2018-19,Pudukkottai,Cumbu,23,0.02
+2018-19,Pudukkottai,Ragi,49,0.02
+2018-19,Pudukkottai,Maize,27252,1.05
+2018-19,Pudukkottai,Other Cereals,120,0.43
+2018-19,Pudukkottai,Total Cereals,199150,1.96
+2018-19,Pudukkottai,Total Pulses,4153,0.75
+2018-19,Pudukkottai,Groundnut,30783,3.06
+2018-19,Pudukkottai,Gingelly,746,3.24
+2018-19,Pudukkottai,Sugarcane,257694,1.5
+2018-19,Pudukkottai,Cotton,48,0.01
+2018-19,Thanjavur,Paddy,668508,10.1
+2018-19,Thanjavur,Cholam,9,0
+2018-19,Thanjavur,Cumbu,7,0
+2018-19,Thanjavur,Ragi,11,0
+2018-19,Thanjavur,Maize,7521,0.29
+2018-19,Thanjavur,Other Cereals,34,0
+2018-19,Thanjavur,Total Cereals,676090,6.66
+2018-19,Thanjavur,Total Pulses,31831,5.72
+2018-19,Thanjavur,Groundnut,32762,3.25
+2018-19,Thanjavur,Gingelly,1113,4.83
+2018-19,Thanjavur,Sugarcane,479655,2.8
+2018-19,Thanjavur,Cotton,2867,0.65
+2018-19,Tiruvarur,Paddy,699921,10.5
+2018-19,Tiruvarur,Cholam,0,0
+2018-19,Tiruvarur,Cumbu,0,0
+2018-19,Tiruvarur,Ragi,0,0
+2018-19,Tiruvarur,Maize,0,0
+2018-19,Tiruvarur,Other Cereals,0,0
+2018-19,Tiruvarur,Total Cereals,699921,6.89
+2018-19,Tiruvarur,Total Pulses,31336,5.63
+2018-19,Tiruvarur,Groundnut,13188,1.31
+2018-19,Tiruvarur,Gingelly,338,1.47
+2018-19,Tiruvarur,Sugarcane,16768,0.1
+2018-19,Tiruvarur,Cotton,11933,2.72
+2018-19,Nagapattinam,Paddy,447448,6.7
+2018-19,Nagapattinam,Cholam,0,0
+2018-19,Nagapattinam,Cumbu,0,0
+2018-19,Nagapattinam,Ragi,4,0
+2018-19,Nagapattinam,Maize,89,0
+2018-19,Nagapattinam,Other Cereals,0,0
+2018-19,Nagapattinam,Total Cereals,447541,4.41
+2018-19,Nagapattinam,Total Pulses,32638,5.87
+2018-19,Nagapattinam,Groundnut,6699,0.66
+2018-19,Nagapattinam,Gingelly,174,0.75
+2018-19,Nagapattinam,Sugarcane,59491,0.35
+2018-19,Nagapattinam,Cotton,9732,2.22
+2018-19,Madurai,Paddy,84577,1.3
+2018-19,Madurai,Cholam,31271,7.26
+2018-19,Madurai,Cumbu,4955,3.45
+2018-19,Madurai,Ragi,36,0.01
+2018-19,Madurai,Maize,59377,2.29
+2018-19,Madurai,Other Cereals,3615,41.41
+2018-19,Madurai,Total Cereals,183831,1.81
+2018-19,Madurai,Total Pulses,10083,1.81
+2018-19,Madurai,Groundnut,5329,0.53
+2018-19,Madurai,Gingelly,105,0.46
+2018-19,Madurai,Sugarcane,198907,1.16
+2018-19,Madurai,Cotton,24904,5.68
+2018-19,Theni,Paddy,37257,0.6
+2018-19,Theni,Cholam,39769,9.23
+2018-19,Theni,Cumbu,2942,2.05
+2018-19,Theni,Ragi,79,0.02
+2018-19,Theni,Maize,62797,2.42
+2018-19,Theni,Other Cereals,132,0.72
+2018-19,Theni,Total Cereals,142976,1.41
+2018-19,Theni,Total Pulses,10886,1.96
+2018-19,Theni,Groundnut,4156,0.41
+2018-19,Theni,Gingelly,327,1.42
+2018-19,Theni,Sugarcane,312400,1.82
+2018-19,Theni,Cotton,5751,1.31
+2018-19,Dindigul,Paddy,49455,0.7
+2018-19,Dindigul,Cholam,71577,16.62
+2018-19,Dindigul,Cumbu,867,0.6
+2018-19,Dindigul,Ragi,71,0.02
+2018-19,Dindigul,Maize,240795,9.29
+2018-19,Dindigul,Other Cereals,50,0.34
+2018-19,Dindigul,Total Cereals,362815,3.57
+2018-19,Dindigul,Total Pulses,20101,3.61
+2018-19,Dindigul,Groundnut,18108,1.8
+2018-19,Dindigul,Gingelly,222,0.96
+2018-19,Dindigul,Sugarcane,137500,0.8
+2018-19,Dindigul,Cotton,17308,3.95
+2018-19,Ramanathapuram,Paddy,35967,0.5
+2018-19,Ramanathapuram,Cholam,2029,0.47
+2018-19,Ramanathapuram,Cumbu,458,0.32
+2018-19,Ramanathapuram,Ragi,1471,0.46
+2018-19,Ramanathapuram,Maize,5026,0.19
+2018-19,Ramanathapuram,Other Cereals,1557,18.48
+2018-19,Ramanathapuram,Total Cereals,46508,0.46
+2018-19,Ramanathapuram,Total Pulses,2656,0.48
+2018-19,Ramanathapuram,Groundnut,3223,0.32
+2018-19,Ramanathapuram,Gingelly,191,0.83
+2018-19,Ramanathapuram,Sugarcane,21301,0.12
+2018-19,Ramanathapuram,Cotton,658,0.15
+2018-19,Virudhunagar,Paddy,70470,1.1
+2018-19,Virudhunagar,Cholam,25962,6.03
+2018-19,Virudhunagar,Cumbu,3464,2.41
+2018-19,Virudhunagar,Ragi,234,0.07
+2018-19,Virudhunagar,Maize,149763,5.78
+2018-19,Virudhunagar,Other Cereals,2603,30.25
+2018-19,Virudhunagar,Total Cereals,252496,2.49
+2018-19,Virudhunagar,Total Pulses,6444,1.16
+2018-19,Virudhunagar,Groundnut,5073,0.5
+2018-19,Virudhunagar,Gingelly,513,2.23
+2018-19,Virudhunagar,Sugarcane,133496,0.78
+2018-19,Virudhunagar,Cotton,28305,6.45
+2018-19,Sivaganga,Paddy,64516,1
+2018-19,Sivaganga,Cholam,238,0.06
+2018-19,Sivaganga,Cumbu,8,0.01
+2018-19,Sivaganga,Ragi,324,0.1
+2018-19,Sivaganga,Maize,255,0.01
+2018-19,Sivaganga,Other Cereals,51,0.54
+2018-19,Sivaganga,Total Cereals,65392,0.64
+2018-19,Sivaganga,Total Pulses,1564,0.28
+2018-19,Sivaganga,Groundnut,6352,0.63
+2018-19,Sivaganga,Gingelly,75,0.33
+2018-19,Sivaganga,Sugarcane,185431,1.08
+2018-19,Sivaganga,Cotton,1636,0.37
+2018-19,Tirunelveli,Paddy,294206,4.4
+2018-19,Tirunelveli,Cholam,1234,0.29
+2018-19,Tirunelveli,Cumbu,289,0.2
+2018-19,Tirunelveli,Ragi,110,0.03
+2018-19,Tirunelveli,Maize,69971,2.7
+2018-19,Tirunelveli,Other Cereals,30,0.35
+2018-19,Tirunelveli,Total Cereals,365840,3.6
+2018-19,Tirunelveli,Total Pulses,18982,3.41
+2018-19,Tirunelveli,Groundnut,1844,0.18
+2018-19,Tirunelveli,Gingelly,234,1.02
+2018-19,Tirunelveli,Sugarcane,252466,1.47
+2018-19,Tirunelveli,Cotton,7420,1.69
+2018-19,Thoothukudi,Paddy,60950,0.9
+2018-19,Thoothukudi,Cholam,13425,3.12
+2018-19,Thoothukudi,Cumbu,17212,11.99
+2018-19,Thoothukudi,Ragi,112,0.03
+2018-19,Thoothukudi,Maize,94256,3.64
+2018-19,Thoothukudi,Other Cereals,359,4
+2018-19,Thoothukudi,Total Cereals,186314,1.83
+2018-19,Thoothukudi,Total Pulses,36818,6.61
+2018-19,Thoothukudi,Groundnut,2249,0.22
+2018-19,Thoothukudi,Gingelly,82,0.36
+2018-19,Thoothukudi,Sugarcane,3933,0.02
+2018-19,Thoothukudi,Cotton,14465,3.3
+2018-19,Nilgiris,Paddy,921,0
+2018-19,Nilgiris,Cholam,0,0
+2018-19,Nilgiris,Cumbu,0,0
+2018-19,Nilgiris,Ragi,0,0
+2018-19,Nilgiris,Maize,0,0
+2018-19,Nilgiris,Other Cereals,0,0
+2018-19,Nilgiris,Total Cereals,921,0.01
+2018-19,Nilgiris,Total Pulses,1,0
+2018-19,Nilgiris,Groundnut,20,0
+2018-19,Nilgiris,Gingelly,0,0
+2018-19,Nilgiris,Sugarcane,484,0
+2018-19,Nilgiris,Cotton,0,0
+2018-19,Kanniyakumari,Paddy,33034,0.5
+2018-19,Kanniyakumari,Cholam,1,0
+2018-19,Kanniyakumari,Cumbu,0,0
+2018-19,Kanniyakumari,Ragi,0,0
+2018-19,Kanniyakumari,Maize,36,0
+2018-19,Kanniyakumari,Other Cereals,0,0
+2018-19,Kanniyakumari,Total Cereals,33071,0.33
+2018-19,Kanniyakumari,Total Pulses,251,0.05
+2018-19,Kanniyakumari,Groundnut,34,0
+2018-19,Kanniyakumari,Gingelly,0,0
+2018-19,Kanniyakumari,Sugarcane,0,0
+2018-19,Kanniyakumari,Cotton,0,0
+2019-20,Kancheepuram,Paddy,328157,5.35
+2019-20,Kancheepuram,Cholam,32,0.01
+2019-20,Kancheepuram,Cumbu,23,0.02
+2019-20,Kancheepuram,Ragi,739,0.29
+2019-20,Kancheepuram,Maize,29,0
+2019-20,Kancheepuram,Other Cereals,768,0.02
+2019-20,Kancheepuram,Total Cereals,328983,3.34
+2019-20,Kancheepuram,Total Pulses,2794,0.51
+2019-20,Kancheepuram,Groundnut,59359,6.51
+2019-20,Kancheepuram,Gingelly,968,4.86
+2019-20,Kancheepuram,Sugarcane,192688,1.13
+2019-20,Kancheepuram,Cotton,0,0
+2019-20,Tiruvallur,Paddy,380878,6.21
+2019-20,Tiruvallur,Cholam,2,0
+2019-20,Tiruvallur,Cumbu,1484,1.26
+2019-20,Tiruvallur,Ragi,846,0.33
+2019-20,Tiruvallur,Maize,32,0
+2019-20,Tiruvallur,Other Cereals,878,0.03
+2019-20,Tiruvallur,Total Cereals,383243,3.89
+2019-20,Tiruvallur,Total Pulses,7742,1.4
+2019-20,Tiruvallur,Groundnut,16726,1.84
+2019-20,Tiruvallur,Gingelly,1071,5.37
+2019-20,Tiruvallur,Sugarcane,452821,2.65
+2019-20,Tiruvallur,Cotton,0,0
+2019-20,Cuddalore,Paddy,499562,8.15
+2019-20,Cuddalore,Cholam,22,0
+2019-20,Cuddalore,Cumbu,12021,10.19
+2019-20,Cuddalore,Ragi,270,0.11
+2019-20,Cuddalore,Maize,117518,4.15
+2019-20,Cuddalore,Other Cereals,117792,3.81
+2019-20,Cuddalore,Total Cereals,631257,6.42
+2019-20,Cuddalore,Total Pulses,35276,6.4
+2019-20,Cuddalore,Groundnut,59548,6.53
+2019-20,Cuddalore,Gingelly,1376,6.9
+2019-20,Cuddalore,Sugarcane,1997499,11.68
+2019-20,Cuddalore,Cotton,10464,3.27
+2019-20,Villupuram,Paddy,496173,8.09
+2019-20,Villupuram,Cholam,305,0.07
+2019-20,Villupuram,Cumbu,50490,42.79
+2019-20,Villupuram,Ragi,8049,3.14
+2019-20,Villupuram,Maize,101617,3.59
+2019-20,Villupuram,Other Cereals,109673,3.55
+2019-20,Villupuram,Total Cereals,657505,6.68
+2019-20,Villupuram,Total Pulses,84497,15.33
+2019-20,Villupuram,Groundnut,114358,12.55
+2019-20,Villupuram,Gingelly,5680,28.5
+2019-20,Villupuram,Sugarcane,4874759,28.51
+2019-20,Villupuram,Cotton,10663,3.33
+2019-20,Vellore,Paddy,186726,3.05
+2019-20,Vellore,Cholam,7754,1.67
+2019-20,Vellore,Cumbu,4409,3.74
+2019-20,Vellore,Ragi,17723,6.92
+2019-20,Vellore,Maize,22800,0.8
+2019-20,Vellore,Other Cereals,40531,1.31
+2019-20,Vellore,Total Cereals,241059,2.45
+2019-20,Vellore,Total Pulses,24756.96,4.49
+2019-20,Vellore,Groundnut,83872,9.2
+2019-20,Vellore,Gingelly,326,1.64
+2019-20,Vellore,Sugarcane,559647,3.27
+2019-20,Vellore,Cotton,6307,1.97
+2019-20,Tiruvannamalai,Paddy,390790,6.37
+2019-20,Tiruvannamalai,Cholam,27,0.01
+2019-20,Tiruvannamalai,Cumbu,5932,5.03
+2019-20,Tiruvannamalai,Ragi,10259,4.01
+2019-20,Tiruvannamalai,Maize,6765,0.24
+2019-20,Tiruvannamalai,Other Cereals,17028,0.55
+2019-20,Tiruvannamalai,Total Cereals,428167,4.35
+2019-20,Tiruvannamalai,Total Pulses,34026,6.17
+2019-20,Tiruvannamalai,Groundnut,199729,21.92
+2019-20,Tiruvannamalai,Gingelly,844,4.23
+2019-20,Tiruvannamalai,Sugarcane,1686484,9.86
+2019-20,Tiruvannamalai,Cotton,1416,0.44
+2019-20,Salem,Paddy,37371,0.61
+2019-20,Salem,Cholam,57801,12.44
+2019-20,Salem,Cumbu,2129,1.8
+2019-20,Salem,Ragi,14261,5.57
+2019-20,Salem,Maize,358634,12.65
+2019-20,Salem,Other Cereals,372913,12.07
+2019-20,Salem,Total Cereals,471808,4.8
+2019-20,Salem,Total Pulses,43460.82,7.89
+2019-20,Salem,Groundnut,35159,3.86
+2019-20,Salem,Gingelly,303,1.52
+2019-20,Salem,Sugarcane,534518,3.13
+2019-20,Salem,Cotton,31778,9.92
+2019-20,Namakkal,Paddy,28747,0.47
+2019-20,Namakkal,Cholam,39917,8.59
+2019-20,Namakkal,Cumbu,472,0.4
+2019-20,Namakkal,Ragi,1545,0.6
+2019-20,Namakkal,Maize,67900,2.4
+2019-20,Namakkal,Other Cereals,69448,2.25
+2019-20,Namakkal,Total Cereals,139257,1.42
+2019-20,Namakkal,Total Pulses,8116.134,1.47
+2019-20,Namakkal,Groundnut,47195,5.18
+2019-20,Namakkal,Gingelly,224,1.12
+2019-20,Namakkal,Sugarcane,1268693,7.42
+2019-20,Namakkal,Cotton,5643,1.76
+2019-20,Dharmapuri,Paddy,17025,0.28
+2019-20,Dharmapuri,Cholam,46139,9.93
+2019-20,Dharmapuri,Cumbu,1782,1.51
+2019-20,Dharmapuri,Ragi,30203,11.8
+2019-20,Dharmapuri,Maize,34033,1.2
+2019-20,Dharmapuri,Other Cereals,64249,2.08
+2019-20,Dharmapuri,Total Cereals,134341,1.37
+2019-20,Dharmapuri,Total Pulses,43552.24,7.9
+2019-20,Dharmapuri,Groundnut,19025,2.09
+2019-20,Dharmapuri,Gingelly,3,0.02
+2019-20,Dharmapuri,Sugarcane,448044,2.62
+2019-20,Dharmapuri,Cotton,22951,7.17
+2019-20,Krishnagiri,Paddy,112614,1.84
+2019-20,Krishnagiri,Cholam,8146,1.75
+2019-20,Krishnagiri,Cumbu,2133,1.81
+2019-20,Krishnagiri,Ragi,150479,58.79
+2019-20,Krishnagiri,Maize,24199,0.85
+2019-20,Krishnagiri,Other Cereals,174738,5.65
+2019-20,Krishnagiri,Total Cereals,298165,3.03
+2019-20,Krishnagiri,Total Pulses,43212.85,7.84
+2019-20,Krishnagiri,Groundnut,38603,4.24
+2019-20,Krishnagiri,Gingelly,0,0
+2019-20,Krishnagiri,Sugarcane,57037,0.33
+2019-20,Krishnagiri,Cotton,4134,1.29
+2019-20,Coimbatore,Paddy,5875,0.1
+2019-20,Coimbatore,Cholam,22208,4.78
+2019-20,Coimbatore,Cumbu,457,0.39
+2019-20,Coimbatore,Ragi,49,0.02
+2019-20,Coimbatore,Maize,28648,1.01
+2019-20,Coimbatore,Other Cereals,28698,0.93
+2019-20,Coimbatore,Total Cereals,57259,0.58
+2019-20,Coimbatore,Total Pulses,6846.508,1.24
+2019-20,Coimbatore,Groundnut,10552,1.16
+2019-20,Coimbatore,Gingelly,4,0.02
+2019-20,Coimbatore,Sugarcane,45210,0.26
+2019-20,Coimbatore,Cotton,1618,0.51
+2019-20,Tiruppur,Paddy,52001,0.85
+2019-20,Tiruppur,Cholam,11296,2.43
+2019-20,Tiruppur,Cumbu,97,0.08
+2019-20,Tiruppur,Ragi,7,0
+2019-20,Tiruppur,Maize,149624,5.28
+2019-20,Tiruppur,Other Cereals,149636,4.84
+2019-20,Tiruppur,Total Cereals,213025,2.17
+2019-20,Tiruppur,Total Pulses,10419.08,1.89
+2019-20,Tiruppur,Groundnut,15246,1.67
+2019-20,Tiruppur,Gingelly,255,1.28
+2019-20,Tiruppur,Sugarcane,399067,2.33
+2019-20,Tiruppur,Cotton,2940,0.92
+2019-20,Erode,Paddy,176560,2.88
+2019-20,Erode,Cholam,54,0.01
+2019-20,Erode,Cumbu,483,0.41
+2019-20,Erode,Ragi,18318,7.16
+2019-20,Erode,Maize,117400,4.14
+2019-20,Erode,Other Cereals,135729,4.39
+2019-20,Erode,Total Cereals,312844,3.18
+2019-20,Erode,Total Pulses,4884,0.89
+2019-20,Erode,Groundnut,38049,4.18
+2019-20,Erode,Gingelly,2519,12.64
+2019-20,Erode,Sugarcane,1580779,9.25
+2019-20,Erode,Cotton,2485,0.78
+2019-20,Tiruchirappalli,Paddy,233713,3.81
+2019-20,Tiruchirappalli,Cholam,62208,13.39
+2019-20,Tiruchirappalli,Cumbu,600,0.51
+2019-20,Tiruchirappalli,Ragi,30,0.01
+2019-20,Tiruchirappalli,Maize,113588,4.01
+2019-20,Tiruchirappalli,Other Cereals,113622,3.68
+2019-20,Tiruchirappalli,Total Cereals,410154,4.17
+2019-20,Tiruchirappalli,Total Pulses,9074.778,1.65
+2019-20,Tiruchirappalli,Groundnut,19909,2.18
+2019-20,Tiruchirappalli,Gingelly,575,2.88
+2019-20,Tiruchirappalli,Sugarcane,144286,0.84
+2019-20,Tiruchirappalli,Cotton,21112,6.59
+2019-20,Karur,Paddy,39560,0.65
+2019-20,Karur,Cholam,12276,2.64
+2019-20,Karur,Cumbu,822,0.7
+2019-20,Karur,Ragi,8,0
+2019-20,Karur,Maize,7936,0.28
+2019-20,Karur,Other Cereals,7944,0.26
+2019-20,Karur,Total Cereals,60616,0.62
+2019-20,Karur,Total Pulses,5781,1.05
+2019-20,Karur,Groundnut,4416,0.48
+2019-20,Karur,Gingelly,1354,6.79
+2019-20,Karur,Sugarcane,114223,0.67
+2019-20,Karur,Cotton,623,0.19
+2019-20,Perambalur,Paddy,10880,0.18
+2019-20,Perambalur,Cholam,1377,0.3
+2019-20,Perambalur,Cumbu,438,0.37
+2019-20,Perambalur,Ragi,6,0
+2019-20,Perambalur,Maize,464479,16.39
+2019-20,Perambalur,Other Cereals,464501,15.03
+2019-20,Perambalur,Total Cereals,477408,4.85
+2019-20,Perambalur,Total Pulses,661,0.12
+2019-20,Perambalur,Groundnut,2494,0.27
+2019-20,Perambalur,Gingelly,105,0.53
+2019-20,Perambalur,Sugarcane,299467,1.75
+2019-20,Perambalur,Cotton,30194,9.43
+2019-20,Ariyalur,Paddy,89455,1.46
+2019-20,Ariyalur,Cholam,134,0.03
+2019-20,Ariyalur,Cumbu,1928,1.63
+2019-20,Ariyalur,Ragi,86,0.03
+2019-20,Ariyalur,Maize,97614,3.44
+2019-20,Ariyalur,Other Cereals,97703,3.16
+2019-20,Ariyalur,Total Cereals,189329,1.92
+2019-20,Ariyalur,Total Pulses,4472,0.81
+2019-20,Ariyalur,Groundnut,37524,4.12
+2019-20,Ariyalur,Gingelly,354,1.78
+2019-20,Ariyalur,Sugarcane,388567,2.27
+2019-20,Ariyalur,Cotton,21803,6.81
+2019-20,Pudukkottai,Paddy,196828,3.21
+2019-20,Pudukkottai,Cholam,184,0.04
+2019-20,Pudukkottai,Cumbu,13,0.01
+2019-20,Pudukkottai,Ragi,103,0.04
+2019-20,Pudukkottai,Maize,21860,0.77
+2019-20,Pudukkottai,Other Cereals,21964,0.71
+2019-20,Pudukkottai,Total Cereals,218997,2.23
+2019-20,Pudukkottai,Total Pulses,3123,0.57
+2019-20,Pudukkottai,Groundnut,23076,2.53
+2019-20,Pudukkottai,Gingelly,487,2.44
+2019-20,Pudukkottai,Sugarcane,252003,1.47
+2019-20,Pudukkottai,Cotton,66,0.02
+2019-20,Thanjavur,Paddy,683424,11.15
+2019-20,Thanjavur,Cholam,16,0
+2019-20,Thanjavur,Cumbu,6,0.01
+2019-20,Thanjavur,Ragi,5,0
+2019-20,Thanjavur,Maize,7546,0.27
+2019-20,Thanjavur,Other Cereals,7551,0.24
+2019-20,Thanjavur,Total Cereals,690997,7.02
+2019-20,Thanjavur,Total Pulses,17763,3.22
+2019-20,Thanjavur,Groundnut,26853,2.95
+2019-20,Thanjavur,Gingelly,1904,9.55
+2019-20,Thanjavur,Sugarcane,453029,2.65
+2019-20,Thanjavur,Cotton,8170,2.55
+2019-20,Tiruvarur,Paddy,656436,10.71
+2019-20,Tiruvarur,Cholam,0,0
+2019-20,Tiruvarur,Cumbu,0,0
+2019-20,Tiruvarur,Ragi,7,0
+2019-20,Tiruvarur,Maize,70,0
+2019-20,Tiruvarur,Other Cereals,77,0
+2019-20,Tiruvarur,Total Cereals,656513,6.67
+2019-20,Tiruvarur,Total Pulses,29134,5.29
+2019-20,Tiruvarur,Groundnut,14430,1.58
+2019-20,Tiruvarur,Gingelly,215,1.08
+2019-20,Tiruvarur,Sugarcane,7689,0.04
+2019-20,Tiruvarur,Cotton,30586,9.55
+2019-20,Nagapattinam,Paddy,568135,9.27
+2019-20,Nagapattinam,Cholam,0,0
+2019-20,Nagapattinam,Cumbu,0,0
+2019-20,Nagapattinam,Ragi,0,0
+2019-20,Nagapattinam,Maize,97,0
+2019-20,Nagapattinam,Other Cereals,97,0
+2019-20,Nagapattinam,Total Cereals,568232,5.78
+2019-20,Nagapattinam,Total Pulses,22770,4.13
+2019-20,Nagapattinam,Groundnut,4088,0.45
+2019-20,Nagapattinam,Gingelly,106,0.53
+2019-20,Nagapattinam,Sugarcane,39686,0.23
+2019-20,Nagapattinam,Cotton,12376,3.86
+2019-20,Madurai,Paddy,200892,3.28
+2019-20,Madurai,Cholam,17983,3.87
+2019-20,Madurai,Cumbu,2150,1.82
+2019-20,Madurai,Ragi,58,0.02
+2019-20,Madurai,Maize,76893,2.71
+2019-20,Madurai,Other Cereals,76954,2.49
+2019-20,Madurai,Total Cereals,301057,3.06
+2019-20,Madurai,Total Pulses,7153.112,1.3
+2019-20,Madurai,Groundnut,4223,0.46
+2019-20,Madurai,Gingelly,26,0.13
+2019-20,Madurai,Sugarcane,127072,0.74
+2019-20,Madurai,Cotton,17131,5.35
+2019-20,Theni,Paddy,70142,1.14
+2019-20,Theni,Cholam,54071,11.64
+2019-20,Theni,Cumbu,8639,7.32
+2019-20,Theni,Ragi,68,0.03
+2019-20,Theni,Maize,47056,1.66
+2019-20,Theni,Other Cereals,47126,1.52
+2019-20,Theni,Total Cereals,180095,1.83
+2019-20,Theni,Total Pulses,10926,1.98
+2019-20,Theni,Groundnut,7453,0.82
+2019-20,Theni,Gingelly,138,0.69
+2019-20,Theni,Sugarcane,371436,2.17
+2019-20,Theni,Cotton,8552,2.67
+2019-20,Dindigul,Paddy,35848,0.58
+2019-20,Dindigul,Cholam,56288,12.12
+2019-20,Dindigul,Cumbu,518,0.44
+2019-20,Dindigul,Ragi,35,0.01
+2019-20,Dindigul,Maize,191585,6.76
+2019-20,Dindigul,Other Cereals,191627,6.2
+2019-20,Dindigul,Total Cereals,284289,2.89
+2019-20,Dindigul,Total Pulses,17059.57,3.1
+2019-20,Dindigul,Groundnut,9093,1
+2019-20,Dindigul,Gingelly,120,0.6
+2019-20,Dindigul,Sugarcane,210267,1.23
+2019-20,Dindigul,Cotton,16110,5.03
+2019-20,Ramanathapuram,Paddy,55397,0.9
+2019-20,Ramanathapuram,Cholam,4210,0.91
+2019-20,Ramanathapuram,Cumbu,583,0.49
+2019-20,Ramanathapuram,Ragi,1831,0.72
+2019-20,Ramanathapuram,Maize,10407,0.37
+2019-20,Ramanathapuram,Other Cereals,12239,0.4
+2019-20,Ramanathapuram,Total Cereals,74014,0.75
+2019-20,Ramanathapuram,Total Pulses,2419,0.44
+2019-20,Ramanathapuram,Groundnut,2660,0.29
+2019-20,Ramanathapuram,Gingelly,149,0.75
+2019-20,Ramanathapuram,Sugarcane,11980,0.07
+2019-20,Ramanathapuram,Cotton,803,0.25
+2019-20,Virudhunagar,Paddy,69963,1.14
+2019-20,Virudhunagar,Cholam,32142,6.92
+2019-20,Virudhunagar,Cumbu,3227,2.73
+2019-20,Virudhunagar,Ragi,334,0.13
+2019-20,Virudhunagar,Maize,258780,9.13
+2019-20,Virudhunagar,Other Cereals,259123,8.38
+2019-20,Virudhunagar,Total Cereals,367050,3.73
+2019-20,Virudhunagar,Total Pulses,5673.704,1.03
+2019-20,Virudhunagar,Groundnut,8528,0.94
+2019-20,Virudhunagar,Gingelly,344,1.73
+2019-20,Virudhunagar,Sugarcane,161698,0.95
+2019-20,Virudhunagar,Cotton,32816,10.25
+2019-20,Sivaganga,Paddy,41283,0.67
+2019-20,Sivaganga,Cholam,230,0.05
+2019-20,Sivaganga,Cumbu,11,0.01
+2019-20,Sivaganga,Ragi,497,0.19
+2019-20,Sivaganga,Maize,158,0.01
+2019-20,Sivaganga,Other Cereals,655,0.02
+2019-20,Sivaganga,Total Cereals,42237,0.43
+2019-20,Sivaganga,Total Pulses,1022,0.19
+2019-20,Sivaganga,Groundnut,4975,0.55
+2019-20,Sivaganga,Gingelly,60,0.3
+2019-20,Sivaganga,Sugarcane,104369,0.61
+2019-20,Sivaganga,Cotton,1254,0.39
+2019-20,Tirunelveli,Paddy,362006,5.9
+2019-20,Tirunelveli,Cholam,8203,1.77
+2019-20,Tirunelveli,Cumbu,498,0.42
+2019-20,Tirunelveli,Ragi,44,0.02
+2019-20,Tirunelveli,Maize,119182,4.2
+2019-20,Tirunelveli,Other Cereals,119230,3.86
+2019-20,Tirunelveli,Total Cereals,489964,4.98
+2019-20,Tirunelveli,Total Pulses,26162,4.75
+2019-20,Tirunelveli,Groundnut,2131,0.23
+2019-20,Tirunelveli,Gingelly,223,1.12
+2019-20,Tirunelveli,Sugarcane,309122,1.81
+2019-20,Tirunelveli,Cotton,6851,2.14
+2019-20,Thoothukudi,Paddy,56652,0.92
+2019-20,Thoothukudi,Cholam,21456,4.62
+2019-20,Thoothukudi,Cumbu,16662,14.12
+2019-20,Thoothukudi,Ragi,115,0.04
+2019-20,Thoothukudi,Maize,387941,13.69
+2019-20,Thoothukudi,Other Cereals,388070,12.56
+2019-20,Thoothukudi,Total Cereals,483078,4.91
+2019-20,Thoothukudi,Total Pulses,38117.26,6.92
+2019-20,Thoothukudi,Groundnut,1901,0.21
+2019-20,Thoothukudi,Gingelly,199,1
+2019-20,Thoothukudi,Sugarcane,3810,0.02
+2019-20,Thoothukudi,Cotton,11457,3.58
+2019-20,Nilgiris,Paddy,888,0.01
+2019-20,Nilgiris,Cholam,0,0
+2019-20,Nilgiris,Cumbu,0,0
+2019-20,Nilgiris,Ragi,0,0
+2019-20,Nilgiris,Maize,0,0
+2019-20,Nilgiris,Other Cereals,0,0
+2019-20,Nilgiris,Total Cereals,898,0.01
+2019-20,Nilgiris,Total Pulses,1,0
+2019-20,Nilgiris,Groundnut,0,0
+2019-20,Nilgiris,Gingelly,0,0
+2019-20,Nilgiris,Sugarcane,380,0
+2019-20,Nilgiris,Cotton,0,0
+2019-20,Kanniyakumari,Paddy,47569,0.78
+2019-20,Kanniyakumari,Cholam,0,0
+2019-20,Kanniyakumari,Cumbu,0,0
+2019-20,Kanniyakumari,Ragi,0,0
+2019-20,Kanniyakumari,Maize,46,0
+2019-20,Kanniyakumari,Other Cereals,46,0
+2019-20,Kanniyakumari,Total Cereals,47615,0.48
+2019-20,Kanniyakumari,Total Pulses,140,0.03
+2019-20,Kanniyakumari,Groundnut,65,0.01
+2019-20,Kanniyakumari,Gingelly,0,0
+2019-20,Kanniyakumari,Sugarcane,10,0
+2019-20,Kanniyakumari,Cotton,0,0

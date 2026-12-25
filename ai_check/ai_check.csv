@@ -1,0 +1,13 @@
+claim_no,claim,verdict,real_figure_or_note
+1,covers all 32 districts,wrong,"31 districts per year ({'2014-15': 31, '2018-19': 31, '2019-20': 31}); state total is a separate row"
+2,yearly figures for every year 2014-15 to 2019-20,wrong,"Only three years: 2014-15, 2018-19, 2019-20 (years in between are missing)"
+3,paddy production rose over the period,wrong,"Fell from 7,949,437 to 6,131,550 tonnes (-22.9%)"
+3.1,cause: irrigation improved,unsupported,Data has no irrigation information
+4,Thanjavur top paddy district 2019-20,correct,"Thanjavur 683,424 tonnes"
+5,cotton reported in tonnes,wrong,"Cotton is counted in bales of 170 kg lint each. The 2019 and 2020 file headers also say 'in tonnes', which conflicts with the bale unit"
+6,sugarcane largest by weight every year,correct,"Largest crop each year: ['Sugarcane', 'Sugarcane', 'Sugarcane']. Note cane is weight of cane, not a processed product, so it is not comparable with grain"
+7,Villupuram largest sugarcane 2014-15,correct,"Villupuram 9,368,212 tonnes"
+8,sugarcane roughly stable 2014-15 to 2019-20,wrong,"State total fell from 28,092,784 to 17,096,340 tonnes (-39.1%)"
+9,Maize + Other Cereals can be added for 2019-20,wrong,"In the 2019-20 file Other Cereals appears to already include Maize (e.g. Salem Maize 358,634, Other Cereals 372,913); adding double counts"
+10,district figures add up to state totals every year,correct,All 36 year-crop totals match district sums within 0.01%
+11,fall caused by drought,unsupported,Data has no rainfall or cause information; the question needs other sources

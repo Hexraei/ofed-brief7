@@ -1,0 +1,56 @@
+source_file,change,detail
+productionofprincipal_bydistricts_0.csv,year label,set year = 2014-15 (assumed: file has no year; user said it is the 2014-15 file)
+productionofprincipal_bydistricts_0.csv,columns,"renamed 24 verbose headers to crop + production_tonnes / pct_of_state (12 crops); reshaped wide -> long (one row per year, district, crop)"
+productionofprincipal_bydistricts_0.csv,district name,"""Thiruvallur"" -> ""Tiruvallur"""
+productionofprincipal_bydistricts_0.csv,district name,"""Thiruvarur"" -> ""Tiruvarur"""
+productionofprincipal_bydistricts_0.csv,district name,"""Thoothukkudi"" -> ""Thoothukudi"""
+productionofprincipal_bydistricts_0.csv,district name,"""The Nilgiris"" -> ""Nilgiris"""
+productionofprincipal_bydistricts_0.csv,totals row,"""STATE"" row moved out of district data into state_totals.csv"
+production_of_principal_crops_by_districts_2019.csv,year label,set year = 2018-19 (assumed: SHB 2019)
+production_of_principal_crops_by_districts_2019.csv,columns,"renamed 24 verbose headers to crop + production_tonnes / pct_of_state (12 crops); reshaped wide -> long (one row per year, district, crop)"
+production_of_principal_crops_by_districts_2019.csv,district name,"""The Nilgiris"" -> ""Nilgiris"""
+production_of_principal_crops_by_districts_2019.csv,totals row,"""State Total"" row moved out of district data into state_totals.csv"
+production_of_principal_crops_by_districts_2020.csv,year label,set year = 2019-20 (assumed: SHB 2020)
+production_of_principal_crops_by_districts_2020.csv,columns,"renamed 24 verbose headers to crop + production_tonnes / pct_of_state (12 crops); reshaped wide -> long (one row per year, district, crop)"
+production_of_principal_crops_by_districts_2020.csv,totals row,"""State Total"" row moved out of district data into state_totals.csv"
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Cuddalore: six cereals sum 747185 != Total Cereals 631257
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Villupuram: six cereals sum 766307 != Total Cereals 657505
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Vellore: six cereals sum 279943 != Total Cereals 241059
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Vellore: non-integer Total Pulses 24756.96
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Salem: six cereals sum 843109 != Total Cereals 471808
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Salem: non-integer Total Pulses 43460.82
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Namakkal: six cereals sum 208029 != Total Cereals 139257
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Namakkal: non-integer Total Pulses 8116.134
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Dharmapuri: six cereals sum 193431 != Total Cereals 134341
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Dharmapuri: non-integer Total Pulses 43552.24
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Krishnagiri: six cereals sum 472309 != Total Cereals 298165
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Krishnagiri: non-integer Total Pulses 43212.85
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Coimbatore: six cereals sum 85935 != Total Cereals 57259
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Coimbatore: non-integer Total Pulses 6846.508
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Tiruppur: six cereals sum 362661 != Total Cereals 213025
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Tiruppur: non-integer Total Pulses 10419.08
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Erode: six cereals sum 448544 != Total Cereals 312844
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Tiruchirappalli: six cereals sum 523761 != Total Cereals 410154
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Tiruchirappalli: non-integer Total Pulses 9074.778
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Karur: six cereals sum 68546 != Total Cereals 60616
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Perambalur: six cereals sum 941681 != Total Cereals 477408
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Ariyalur: six cereals sum 286920 != Total Cereals 189329
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Pudukkottai: six cereals sum 240952 != Total Cereals 218997
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Thanjavur: six cereals sum 698548 != Total Cereals 690997
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Madurai: six cereals sum 374930 != Total Cereals 301057
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Madurai: non-integer Total Pulses 7153.112
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Theni: six cereals sum 227102 != Total Cereals 180095
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Dindigul: six cereals sum 475901 != Total Cereals 284289
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Dindigul: non-integer Total Pulses 17059.57
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Ramanathapuram: six cereals sum 84667 != Total Cereals 74014
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Virudhunagar: six cereals sum 623569 != Total Cereals 367050
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Virudhunagar: non-integer Total Pulses 5673.704
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Sivaganga: six cereals sum 42834 != Total Cereals 42237
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Tirunelveli: six cereals sum 609163 != Total Cereals 489964
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Thoothukudi: six cereals sum 870896 != Total Cereals 483078
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Thoothukudi: non-integer Total Pulses 38117.26
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Nilgiris: six cereals sum 888 != Total Cereals 898
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),"'Other Cereals' appears to already include Maize in most districts (Paddy+Cholam+Cumbu+Ragi+Other = Total Cereals in 23 of 31); do not add Maize and Other Cereals together for 2019-20"
+all files,FLAG (not changed),Units: columns say tonnes but Cotton is in bales of 170 kg lint; Sugarcane is cane weight; 2014-15 file headers give no unit
+all files,year labels,"2014-15, 2018-19 and 2019-20 are assumed from the file names and user note; to confirm on the portal before submitting"
+ai_check/ai_check.csv,step 6 review,"Tests passed after fixing one error in the test file itself (compared a value to a district name). No data changes were needed. Clean data unchanged"
