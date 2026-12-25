@@ -1,16 +1,16 @@
 source_file,change,detail
-productionofprincipal_bydistricts_0.csv,year label,set year = 2014-15 (assumed: file has no year; user said it is the 2014-15 file)
+productionofprincipal_bydistricts_0.csv,year label,set year = 2014-15 (confirmed: matches the 2014-15 rows of the Statistical Hand Book 2022-23 agriculture table; the portal page title also says 2014-15)
 productionofprincipal_bydistricts_0.csv,columns,"renamed 24 verbose headers to crop + production_tonnes / pct_of_state (12 crops); reshaped wide -> long (one row per year, district, crop)"
 productionofprincipal_bydistricts_0.csv,district name,"""Thiruvallur"" -> ""Tiruvallur"""
 productionofprincipal_bydistricts_0.csv,district name,"""Thiruvarur"" -> ""Tiruvarur"""
 productionofprincipal_bydistricts_0.csv,district name,"""Thoothukkudi"" -> ""Thoothukudi"""
 productionofprincipal_bydistricts_0.csv,district name,"""The Nilgiris"" -> ""Nilgiris"""
 productionofprincipal_bydistricts_0.csv,totals row,"""STATE"" row moved out of district data into state_totals.csv"
-production_of_principal_crops_by_districts_2019.csv,year label,set year = 2018-19 (assumed: SHB 2019)
+production_of_principal_crops_by_districts_2019.csv,year label,set year = 2017-18 (confirmed against the Statistical Hand Book 2022-23 agriculture table)
 production_of_principal_crops_by_districts_2019.csv,columns,"renamed 24 verbose headers to crop + production_tonnes / pct_of_state (12 crops); reshaped wide -> long (one row per year, district, crop)"
 production_of_principal_crops_by_districts_2019.csv,district name,"""The Nilgiris"" -> ""Nilgiris"""
 production_of_principal_crops_by_districts_2019.csv,totals row,"""State Total"" row moved out of district data into state_totals.csv"
-production_of_principal_crops_by_districts_2020.csv,year label,set year = 2019-20 (assumed: SHB 2020)
+production_of_principal_crops_by_districts_2020.csv,year label,"set year = 2018-19 (confirmed against Tamil Nadu at a Glance 2021, which gives 2018-19 paddy 6132, sugarcane 17096 thousand tonnes)"
 production_of_principal_crops_by_districts_2020.csv,columns,"renamed 24 verbose headers to crop + production_tonnes / pct_of_state (12 crops); reshaped wide -> long (one row per year, district, crop)"
 production_of_principal_crops_by_districts_2020.csv,totals row,"""State Total"" row moved out of district data into state_totals.csv"
 production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Cuddalore: six cereals sum 747185 != Total Cereals 631257
@@ -50,7 +50,7 @@ production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Tirunelve
 production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Thoothukudi: six cereals sum 870896 != Total Cereals 483078
 production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Thoothukudi: non-integer Total Pulses 38117.26
 production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),Nilgiris: six cereals sum 888 != Total Cereals 898
-production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),"'Other Cereals' appears to already include Maize in most districts (Paddy+Cholam+Cumbu+Ragi+Other = Total Cereals in 23 of 31); do not add Maize and Other Cereals together for 2019-20"
+production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),"'Other Cereals' appears to already include Maize in most districts (Paddy+Cholam+Cumbu+Ragi+Other = Total Cereals in 23 of 31); do not add Maize and Other Cereals together for 2018-19"
 all files,FLAG (not changed),Units: columns say tonnes but Cotton is in bales of 170 kg lint; Sugarcane is cane weight; 2014-15 file headers give no unit
-all files,year labels,"2014-15, 2018-19 and 2019-20 are assumed from the file names and user note; to confirm on the portal before submitting"
-ai_check/ai_check.csv,step 6 review,"Tests passed after fixing one error in the test file itself (compared a value to a district name). No data changes were needed. Clean data unchanged"
+ai_check/ai_check.csv,step 6 review,"Tests passed after fixing one error in the test file itself (compared a value to a district name). No data changes were needed"
+all files,year labels CORRECTED,"Earlier labels 2018-19 (SHB 2019 file) and 2019-20 (SHB 2020 file) were wrong. State totals match the official 2017-18 and 2018-19 figures instead. All files, charts and the write-up were relabelled 2017-18 and 2018-19"

@@ -7,6 +7,6 @@
 
 ## Prompt
 
-Below is a table of crop production in Tamil Nadu by district, in tonnes. Paddy is in terms of rice and sugarcane is the weight of cane. It has three years: 2014-15, 2018-19 and 2019-20. The last row is the state total. Write a summary of about 150 words for a district office reader. Include the main numbers you rely on. Use only the table.
+Below is a table of crop production in Tamil Nadu by district, in tonnes. Paddy is in terms of rice and sugarcane is the weight of cane. It has three years: 2014-15, 2017-18 and 2018-19. The last row is the state total. Write a summary of about 150 words for a district office reader. Include the main numbers you rely on. Use only the table.
 
 (paste table_for_ai.csv here)

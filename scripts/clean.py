@@ -1,8 +1,8 @@
 import csv, re, os
 R=os.path.expanduser('~/ofed-brief7/raw/'); C=os.path.expanduser('~/ofed-brief7/clean/')
-FILES=[('productionofprincipal_bydistricts_0.csv','2014-15 (assumed: file has no year; user said it is the 2014-15 file)'),
- ('production_of_principal_crops_by_districts_2019.csv','2018-19 (assumed: SHB 2019)'),
- ('production_of_principal_crops_by_districts_2020.csv','2019-20 (assumed: SHB 2020)')]
+FILES=[('productionofprincipal_bydistricts_0.csv','2014-15 (confirmed: matches the 2014-15 rows of the Statistical Hand Book 2022-23 agriculture table; the portal page title also says 2014-15)'),
+ ('production_of_principal_crops_by_districts_2019.csv','2017-18 (confirmed against the Statistical Hand Book 2022-23 agriculture table)'),
+ ('production_of_principal_crops_by_districts_2020.csv','2018-19 (confirmed against Tamil Nadu at a Glance 2021, which gives 2018-19 paddy 6132, sugarcane 17096 thousand tonnes)')]
 CROPS=['Paddy','Cholam','Cumbu','Ragi','Maize','Other Cereals','Total Cereals','Total Pulses','Groundnut','Gingelly','Sugarcane','Cotton']
 NAME={'Thiruvallur':'Tiruvallur','Thoothukkudi':'Thoothukudi','The Nilgiris':'Nilgiris','Thiruvarur':'Tiruvarur'}
 log=[];dist=[];tot=[]
@@ -38,3 +38,10 @@ for f,y in FILES:
             if p[i]!=int(p[i]): log.append((f,'FLAG (not changed)',f'{x[1]}: non-integer Total Pulses {p[i]}'))
 csv.writer(open(C+'cleaning_log.csv','w',newline='')).writerows([['source_file','change','detail']]+log)
 print(len(dist),len(tot),len(log))
+
+# notes added after checks (kept here so a re-run does not lose them)
+open(C+'cleaning_log.csv','a').write("""production_of_principal_crops_by_districts_2020.csv,FLAG (not changed),"'Other Cereals' appears to already include Maize in most districts (Paddy+Cholam+Cumbu+Ragi+Other = Total Cereals in 23 of 31); do not add Maize and Other Cereals together for 2018-19"
+all files,FLAG (not changed),Units: columns say tonnes but Cotton is in bales of 170 kg lint; Sugarcane is cane weight; 2014-15 file headers give no unit
+ai_check/ai_check.csv,step 6 review,"Tests passed after fixing one error in the test file itself (compared a value to a district name). No data changes were needed"
+all files,year labels CORRECTED,"Earlier labels 2018-19 (SHB 2019 file) and 2019-20 (SHB 2020 file) were wrong. State totals match the official 2017-18 and 2018-19 figures instead. All files, charts and the write-up were relabelled 2017-18 and 2018-19"
+""")

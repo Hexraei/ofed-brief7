@@ -18,14 +18,14 @@ def test_district_sums_equal_state_totals():
         assert abs(v - 100) < 0.01, k
 
 def test_chart_numbers_match_raw_files():
-    raw = {'2014-15': 'productionofprincipal_bydistricts_0.csv', '2018-19': 'production_of_principal_crops_by_districts_2019.csv', '2019-20': 'production_of_principal_crops_by_districts_2020.csv'}
+    raw = {'2014-15': 'productionofprincipal_bydistricts_0.csv', '2017-18': 'production_of_principal_crops_by_districts_2019.csv', '2018-19': 'production_of_principal_crops_by_districts_2020.csv'}
     for y, f in raw.items():
         r = list(csv.reader(open(f'{B}/raw/{f}')))
         assert n['paddy_state'][y] == float(r[-1][2])
         assert n['cane_state'][y] == float(r[-1][22])
-    r = list(csv.reader(open(f'{B}/raw/{raw["2019-20"]}')))[1:-1]
+    r = list(csv.reader(open(f'{B}/raw/{raw["2018-19"]}')))[1:-1]
     top = sorted(((float(x[2]), x[1]) for x in r), reverse=True)[0]
-    assert n['paddy_top10_2019-20'][0] == (top[1], top[0]) and top[1] == 'Thanjavur'
+    assert n['paddy_top10_2018-19'][0] == (top[1], top[0]) and top[1] == 'Thanjavur'
 
 def test_saved_numbers_current_and_charts_exist():
     saved = json.load(open(f'{B}/analysis/numbers.json'))
@@ -37,3 +37,7 @@ def test_saved_numbers_current_and_charts_exist():
 def test_district_names_consistent_across_years():
     names = [{r['district'] for r in d if r['year'] == y} for y in A.YEARS]
     assert names[0] == names[1] == names[2]
+
+def test_handbook_paddy_matches_portal_for_our_years():
+    for y in A.YEARS:
+        assert round(n['paddy_state'][y] / 1e3) == A.HANDBOOK_PADDY[y]
