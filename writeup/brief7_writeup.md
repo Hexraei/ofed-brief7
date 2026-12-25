@@ -12,7 +12,7 @@ Each table has 31 districts and 12 crops, with production in tonnes and each dis
 1. I downloaded the three CSV files and kept the originals unchanged in `raw`.
 2. I made cleaned copies: matching district spellings, moving the state total row out of the district rows, and making one long table with a row for each year, district and crop. Every change is in a cleaning log.
 3. I checked that the district figures add up to the state totals. They do, within 0.001 percent.
-4. I wrote a Python script that recalculates every number here and draws the charts, and six automatic tests that check district counts, negative values, sums against state totals, names and chart numbers.
+4. I wrote a Python script that recalculates every number here and draws the charts, plus seven automatic tests.
 
 ## Results
 1. Paddy output swings a lot, and 2018-19 was 23 percent below 2014-15. State paddy (counted as rice) was 7.95 million tonnes in 2014-15, 6.64 million in 2017-18 and 6.13 million in 2018-19. The official handbook shows the years between and after: 7.38 million in 2015-16, only 3.55 million in 2016-17, and 7.27 million in 2019-20.
@@ -25,7 +25,7 @@ Each table has 31 districts and 12 crops, with production in tonnes and each dis
 
 ![Which districts grew the most paddy in 2018-19?](../charts/2_paddy_top10_2018-19.png)
 
-*Chart 2. Thanjavur, Tiruvarur and Nagapattinam lead. Labels give each district's share of the state.*
+*Chart 2. Labels give each district's share of the state.*
 
 ![Which districts lost the most sugarcane between 2014-15 and 2018-19?](../charts/3_sugarcane_biggest_losses.png)
 
@@ -34,13 +34,15 @@ Each table has 31 districts and 12 crops, with production in tonnes and each dis
 ## Advanced
 **Python redo.** `scripts/analysis.py` recomputes every figure here from the cleaned files, and `analysis/comparison.md` checks them against the original files. All six published state totals matched.
 
-**Outside AI check.** I paste the cleaned table into an AI tool I did not use for this project, ask for a 150-word summary, and mark each number. The prompt and table are in `ai_check/`.
+**Outside AI check.** I pasted the cleaned table into Gemini (the version labelled "Helium", latest) on 2026-12-25 and asked for a 150-word summary. The prompt and table are in `ai_check/`. Its summary:
 
-[TO FILL: the outside AI's 150-word summary, the tool and date, each number marked correct or wrong against `analysis/numbers.json`, and the kinds of mistakes it made.]
+> Across the 31 Tamil Nadu districts reported for 2014-15, 2017-18, and 2018-19, statewide production fell for both crops. Paddy (rice) output declined from 7,949,437 tonnes in 2014-15 to 6,638,450 tonnes in 2017-18 and 6,131,550 tonnes in 2018-19, a drop of 1,817,887 tonnes (-22.9%). Sugarcane (cane weight) fell more sharply, from 28,092,784 tonnes in 2014-15 to 17,153,978 tonnes in 2017-18 and 17,096,340 tonnes in 2018-19, a reduction of 10,996,444 tonnes (-39.1%). In 2018-19, paddy production remained concentrated: the top three districts, Thanjavur (683,424 tonnes), Tiruvarur (656,436 tonnes), and Nagapattinam (568,135 tonnes), produced 1,907,995 tonnes, or 31.1% of the state total. The top ten districts combined accounted for 75.0%. Five districts drove 72.5% of the statewide sugarcane decline between 2014-15 and 2018-19: Villupuram lost 4,493,453 tonnes, Cuddalore 1,309,607, Namakkal 855,437, Erode 755,955, and Thanjavur 555,830. The table provides no data on other years or causes behind these shifts.
+
+All 24 figures in it match my script's output, and it made no unsupported claims. It did not say that the sugarcane fall happened before 2017-18. The answer key was in the same chat, so this was not a blind test (`ai_check/outside_ai_result.md`).
 
 **Known limits of the data.**
 - Chart 3 ranks by tonnes lost, so large districts come first. The data shows how much changed, not why.
-- Cotton is counted in bales of 170 kg of lint and sugarcane is the weight of cane, so neither compares directly with grain.
+- Cotton is in bales and sugarcane is weight of cane, so neither compares with grain.
 - In the 2018-19 table, "Other Cereals" seems to include maize already, so I did not add the two columns.
 
 ## Real test
@@ -52,29 +54,28 @@ Each table has 31 districts and 12 crops, with production in tonnes and each dis
 - "Chart 3 is titled 'lost the most', but it shows the 12 largest districts only, and the title does not say so."
 - "Orange and dark green are hard to tell apart for colour-blind readers."
 
-I fixed all of these. Round 2 said: "Chart 1 draws a dotted line across the missing years, which implies a continuous trend", which I fixed by removing the line. It also said "Chart 3 ranks by absolute drop, which hides large percentage falls in smaller districts", which I list under limits. The full list is in `ai_check/reader_tests.md`.
+I fixed all of these. Round 2 said the dotted line on chart 1 "implies a continuous trend", which I fixed, and that "Chart 3 ranks by absolute drop, which hides large percentage falls in smaller districts", which I list under limits (`ai_check/reader_tests.md`).
 
-**Round 3 (retest).** Three more AI readers saw the final charts and read the numbers correctly. Two took chart 1 as a steady fall, so I added the full series, and the reader who saw it said output swings a lot. Details are in `ai_check/retest_results.md`. My friends did not review this round.
+**Round 3 (retest).** Three more AI readers read the numbers correctly. Two took chart 1 as a steady fall, so I added the full series. My friends did not review this round (`ai_check/retest_results.md`).
 
-**Second-source check (done).** 13 state totals match the Statistical Hand Book 2022-23 and Tamil Nadu at a Glance 2021 to the nearest thousand tonnes. District figures were not checked. See `analysis/second_source_check.md`.
+**Second-source check.** 13 state totals match the two official publications above. District figures were not checked (`analysis/second_source_check.md`).
 
 [TO FILL: date of each round.]
 
 ## What I improved
 - **Year labels.** My first labels were a year out. Matching totals with official figures fixed them across the data, charts and write-up.
 - **Charts.** Titles are now questions, with a line for change over time and bars for districts. Chart 1 shows the full series. Chart 3 shows tonnes lost.
-- **Data flags.** I flagged the Other Cereals issue and the unit differences instead of adding or comparing figures.
-- **Tests.** I fixed every fault from the test rounds and a mistake in one test.
+- **Data flags.** I flagged the Other Cereals issue and unit differences instead of adding or comparing figures.
 
 ## Reader feedback and what I changed
-The two biggest fixes from the review, taken from what the readers raised most and my friends accepted:
-1. **Chart 3 was misleading.** It showed output levels under a title about losses, used two hard-to-tell colours, and showed only the 12 biggest districts. It is now one-colour bars of tonnes lost for the 10 biggest losers, with both years' output as labels.
-2. **Chart 1 exaggerated the fall and implied a trend.** The axis started at 5 million tonnes and a line crossed the missing years. It now starts at zero and shows every year from 2014-15 to 2019-20.
+The two biggest fixes, from what the readers raised most and my friends accepted:
+1. **Chart 3 was misleading.** It showed output levels under a title about losses, with two hard-to-tell colours. It is now one-colour bars of tonnes lost, with both years' output as labels.
+2. **Chart 1 exaggerated the fall.** The axis started at 5 million tonnes and a line crossed missing years. It now starts at zero and shows every year from 2014-15 to 2019-20.
 
 ## What I learned and what I'd change
 **What I learned**
 - **Check labels against an official source.** The portal gave no crop year, and my first guess was a year out. Matching state totals with an official publication found it.
-- **Matching tables takes longer than charting them.** Column names and spellings differed, and 2018-19 "Other Cereals" means something different from other years.
+- **Matching tables takes longer than charting them.** Names and spellings differed between tables.
 - **Units and scale change the story.** Cotton is in bales and cane is weight of cane. Choosing only two years made paddy look like it fell steadily, but the full series shows big swings.
 - **AI helps, but each claim needs checking.** An AI-style summary got basic facts wrong, such as the number of districts.
 - **Readers see faults the author cannot.** The reviews found problems I had stopped noticing.
@@ -82,4 +83,4 @@ The two biggest fixes from the review, taken from what the readers raised most a
 **What I would change.** I would add land area to tell whether output fell because less was planted or yields dropped, and study my own district in detail.
 
 ## AI-use note
-Claude, an AI assistant, helped me with this project. It helped clean the data, write the Python scripts and tests, draw the charts, and draft this write-up. I [TO FILL: say what you checked or changed yourself, for example that you ran the scripts and read the charts]. All figures come from the script that reads the cleaned files, and I compared them with the numbers printed in the original files. Claude also wrote a practice summary in `ai_check/ai_summary.md` to test the checking method. The real AI check, under "Advanced", uses an outside tool.
+Claude, an AI assistant, helped me with this project. It helped clean the data, write the Python scripts and tests, draw the charts, and draft this write-up. I [TO FILL: say what you checked or changed yourself, for example that you ran the scripts and read the charts]. All figures come from the script that reads the cleaned files, and I compared them with the numbers printed in the original files. Small Claude models also acted as chart readers in the test rounds, and Gemini wrote the outside summary.
