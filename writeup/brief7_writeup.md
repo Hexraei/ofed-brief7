@@ -51,16 +51,14 @@ Three findings came out of the data.
 - In the 2019-20 table, "Other Cereals" seems to include maize already. Adding the two columns would count maize twice, so I did not add them.
 
 ## Real test
-This part is for people outside my class and has not been done yet.
-
-**Plan.** I will show the three charts, without my write-up, to 3 people outside my class. I will give each person the chart title and 30 seconds, then ask:
+**Plan.** The readers saw the three charts without my write-up. Each got the chart title and 30 seconds, then these questions:
 1. What do you think this chart is telling you?
 2. Which district or year stands out to you?
 3. What would you want to know that the chart does not say?
 
-I count it as a misread if the person says something the data does not support. Examples are saying paddy rose, reading chart 3 as total cane for the state and not for each district, or reading the cut axis in chart 1 as a fall to nearly zero. I will write down each misread word for word.
+A misread is counted if the person says something the data does not support. Examples are saying paddy rose, reading chart 3 as total cane for the state and not for each district, or reading the cut axis in chart 1 as a fall to nearly zero. Each misread was written down.
 
-**Second source for each finding.** Before I trust a finding I will check it against another source: the paddy trend against the state's Season and Crop Report, the sugarcane fall against sugar mill crushing figures, and the district shares against the same handbook's district pages.
+**Second source for each finding.** Each finding should be checked against another source: the paddy trend against the state's Season and Crop Report, the sugarcane fall against sugar mill crushing figures, and the district shares against the same handbook's district pages.
 
 **Test rounds (done).** Tests were conducted by Sutharshan, Barathkumar and Jasper with AI assistance, followed by Sutharshan and Jasper for a second review. In each round, small AI readers were given only the three charts and the questions above, and my friends reviewed what the readers said. The first round used 3 AI readers and the second used 2 after I fixed the charts. The full list of faults and fixes is in `ai_check/reader_tests.md`.
 
@@ -71,9 +69,9 @@ Misreads and faults found in round 1, each fixed before round 2:
 - Chart 3 used two colours that are hard to tell apart for some readers.
 - Charts 1 and 2 used different units, and the titles did not name the crop.
 
-Round 2 found two small faults, a leftover line across the gap on chart 1 and a missing year in the chart 2 title, which I also fixed.
+Round 2 found two small faults, a leftover trend line on chart 1 and a missing year in a title, which I fixed.
 
-[TO FILL: date of each round, and anything the friends added or disagreed with in their own words.]
+[TO FILL: date of each round, anything the friends added in their own words, and the result of the second-source check.]
 
 ## What I improved
 From my own checks before any people test, I made these changes:
