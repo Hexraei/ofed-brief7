@@ -40,31 +40,33 @@ def charts(n):
         fig.text(0.01, 0.01, SRC, fontsize=8, color='#555')
         fig.tight_layout(rect=(0, 0.04, 1, 1)); fig.savefig(f'{B}/charts/{name}', dpi=150); plt.close(fig)
     fig, ax = plt.subplots(figsize=(7, 4.5))
-    xs = [2014, 2018, 2019]  # real gaps between years kept on the axis
-    v = [n['paddy_state'][y] / 1e6 for y in YEARS]
-    ax.plot(xs, v, marker='o', color=C, lw=2)
-    for x, y in zip(xs, v): ax.text(x, y + 0.12, f'{y:.2f}M', ha='center')
-    ax.set_xticks(xs); ax.set_xticklabels(YEARS); ax.set_ylim(5, 8.7)
-    ax.set_ylabel('Paddy production, million tonnes of rice'); ax.set_xlabel('Agricultural year (labels to confirm; 2015-18 not in data)')
-    ax.set_title('How much paddy does Tamil Nadu grow, and is it changing?')
+    xs = [2014, 2018, 2019]
+    v = [n['paddy_state'][y] / 1e3 for y in YEARS]
+    ax.plot(xs[1:], v[1:], color=C, lw=2)
+    ax.plot(xs, v, 'o', color=C, ms=8)
+    for x, y in zip(xs, v): ax.text(x, y + 150, f'{y:,.0f}', ha='center')
+    ax.text(2016, 5200, 'no data for 2015-16 to 2017-18 (no line drawn)', ha='center', color='#555', fontsize=9)
+    ax.set_xticks(xs); ax.set_xticklabels(YEARS); ax.set_ylim(0, 9500)
+    ax.set_ylabel('Paddy production, thousand tonnes of rice'); ax.set_xlabel('Year')
+    ax.set_title('How much paddy did Tamil Nadu grow in each year we have data for?')
     fin(ax, fig, '1_paddy_state_by_year.png')
     fig, ax = plt.subplots(figsize=(7, 5))
-    t = n['paddy_top10_2019-20'][::-1]
-    ax.barh([k for k, _ in t], [v / 1e3 for _, v in t], color=C)
-    ax.set_xlabel('Paddy production 2019-20, thousand tonnes of rice')
-    ax.set_title('Which districts grow the most paddy?')
+    t2 = n['paddy_top10_2019-20'][::-1]
+    st = n['paddy_state']['2019-20']
+    bars = ax.barh([k for k, _ in t2], [v / 1e3 for _, v in t2], color=C)
+    for b_, (_, v) in zip(bars, t2): ax.text(b_.get_width() + 8, b_.get_y() + b_.get_height() / 2, f'{v/1e3:,.0f}  ({v/st*100:.0f}% of state)', va='center', fontsize=9)
+    ax.set_xlim(0, 950)
+    ax.set_xlabel('Paddy production in 2019-20, thousand tonnes of rice')
+    ax.set_title('Which districts grew the most paddy in 2019-20?')
     fin(ax, fig, '2_paddy_top10_2019-20.png')
-    fig, ax = plt.subplots(figsize=(8, 7.5))
-    t = sorted(n['cane_change'], key=lambda x: -x[2])[:12][::-1]
-    h = 0.38
-    ys = range(len(t))
-    ax.barh([i + h / 2 for i in ys], [x[2] / 1e6 for x in t], h, color=G, label='2014-15')
-    ax.barh([i - h / 2 for i in ys], [x[3] / 1e6 for x in t], h, color=C, label='2019-20')
-    ax.set_yticks(list(ys)); ax.set_yticklabels([x[0] for x in t])
-    ax.set_xlabel('Sugarcane production, million tonnes of cane (12 largest districts in 2014-15)')
-    ax.set_title('Which districts lost the most sugarcane?')
-    ax.legend(frameon=False)
-    fin(ax, fig, '3_sugarcane_2014-15_vs_2019-20.png')
+    fig, ax = plt.subplots(figsize=(8, 5.5))
+    t3 = n['cane_change'][:10][::-1]
+    bars = ax.barh([x[0] for x in t3], [-x[1] / 1e3 for x in t3], color=G)
+    for b_, x in zip(bars, t3): ax.text(b_.get_width() + 40, b_.get_y() + b_.get_height() / 2, f'{x[2]/1e3:,.0f} to {x[3]/1e3:,.0f}', va='center', fontsize=9)
+    ax.set_xlim(0, 5500)
+    ax.set_xlabel('Sugarcane lost, thousand tonnes of cane (labels: output 2014-15 to 2019-20)')
+    ax.set_title('Which districts lost the most sugarcane between 2014-15 and 2019-20?', fontsize=11)
+    fin(ax, fig, '3_sugarcane_biggest_losses.png')
 
 if __name__ == '__main__':
     n = compute()

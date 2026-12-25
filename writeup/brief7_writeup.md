@@ -19,17 +19,17 @@ Three findings came out of the data.
 2. Paddy is grown in a few districts. In 2019-20 the top 10 districts grew 75 percent of the state's paddy. Thanjavur (683,000 tonnes), Tiruvarur (656,000) and Nagapattinam (568,000) together grew 31 percent.
 3. Sugarcane fell 39 percent, mostly in a few districts. State cane output went from 28.1 million tonnes in 2014-15 to 17.1 million in 2019-20. Villupuram lost 4.5 million tonnes, which is 41 percent of the whole fall. Villupuram, Cuddalore, Namakkal, Erode and Thanjavur together account for 72 percent of it.
 
-![How much paddy does Tamil Nadu grow, and is it changing?](../charts/1_paddy_state_by_year.png)
+![How much paddy did Tamil Nadu grow in each year we have data for?](../charts/1_paddy_state_by_year.png)
 
-*Chart 1. State paddy output fell at each step. The vertical axis starts at 5 million tonnes, so the drop looks steeper than it would from zero. The gap between 2014-15 and 2018-19 is four years and the other gap is one year.*
+*Chart 1. State paddy output fell between each pair of years with data. The axis starts at zero. No line joins 2014-15 to 2018-19 because the three years in between are missing.*
 
-![Which districts grow the most paddy?](../charts/2_paddy_top10_2019-20.png)
+![Which districts grew the most paddy in 2019-20?](../charts/2_paddy_top10_2019-20.png)
 
-*Chart 2. The delta-region districts of Thanjavur, Tiruvarur and Nagapattinam lead, followed by Cuddalore and Villupuram. The top 10 grow three quarters of the state's paddy.*
+*Chart 2. The delta-region districts of Thanjavur, Tiruvarur and Nagapattinam lead, followed by Cuddalore and Villupuram. Labels give each district's share of the state. The top 10 grow three quarters of the state's paddy.*
 
-![Which districts lost the most sugarcane?](../charts/3_sugarcane_2014-15_vs_2019-20.png)
+![Which districts lost the most sugarcane between 2014-15 and 2019-20?](../charts/3_sugarcane_biggest_losses.png)
 
-*Chart 3. Each pair of bars is one district, for the 12 districts with the most cane in 2014-15. Villupuram's cane output roughly halved, from 9.4 million to 4.9 million tonnes. Every district shown fell.*
+*Chart 3. Each bar is how much cane a district lost between 2014-15 and 2019-20, for the 10 districts with the biggest losses. The labels give the output in 2014-15 and 2019-20 in thousand tonnes. Villupuram's loss is more than three times any other district's. The chart ranks by tonnes, so small districts with a large percentage fall, such as Thanjavur at about 55 percent, rank lower.*
 
 ## Advanced
 **Python redo.** `scripts/analysis.py` recomputes every figure used here from the cleaned files. `analysis/comparison.md` compares those figures with the numbers printed in the original files. All six published state totals for paddy and sugarcane matched.
@@ -43,7 +43,7 @@ Three findings came out of the data.
 [TO FILL: one or two sentences on the kinds of mistakes the AI made, if any.]
 
 **Known limits of the data.**
-- The data shows how much changed and not why. Rainfall, water supply, prices and mill closures would need other sources.
+- Chart 3 ranks districts by tonnes lost, which puts large districts first. The data shows how much changed and not why. Rainfall, water supply, prices and mill closures would need other sources.
 - Units differ by crop. Cotton is counted in bales of 170 kg of lint and sugarcane is the weight of cane. They cannot be compared directly with grain.
 - In the 2019-20 table, "Other Cereals" seems to include maize already. Adding the two columns would count maize twice, so I did not add them.
 - Some 2019-20 pulse figures have decimals, so they may be calculated and not counted.
@@ -60,7 +60,9 @@ I count it as a misread if the person says something the data does not support. 
 
 **Second source for each finding.** Before I trust a finding I will check it against another source: the paddy trend against the state's Season and Crop Report or a news report of the same years, the sugarcane fall against the sugar mills' crushing figures or a state agriculture report, and the district shares against the district pages of the same handbook.
 
-[TO FILL: names or roles of the 3 people, date, and what each said for each question.]
+**Practice round with AI readers (done).** Before showing real people, I ran the same questions with 3 small AI readers and then 2 more after fixing the charts. They are not people and do not count as the real test. They found faults in the first charts, listed in `ai_check/reader_tests.md`, which I fixed.
+
+[TO FILL: names or roles of the 3 real people, date, and what each said for each question.]
 
 [TO FILL: the misreads found, one line each.]
 
@@ -69,6 +71,7 @@ From my own checks before any people test, I made these changes:
 - I gave each chart a title that is the question it answers, used a line for change over time and bars for districts, and added a note about the cut axis on chart 1.
 - I flagged the Other Cereals issue and the cotton and sugarcane units instead of adding or comparing them.
 - I fixed a mistake in one test.
+- Practice readers (AI, not people) found these faults, which I fixed: the chart 1 axis started at 5 million, a line crossed the years with no data, chart 3 showed output levels under a title about losses, chart 3 used two colours that are hard to tell apart, the units differed between charts, and titles did not name the crop or year. The second practice round found a leftover trend line over the gap and a missing year in a title, which I also fixed.
 
 After the people test I will list the changes I made because of their misreads.
 
