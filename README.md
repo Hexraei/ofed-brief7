@@ -1,6 +1,6 @@
 # OfEd Brief 7: Find the story in your district's public data
 
-Data: Tamil Nadu "Production of Principal Crops by Districts" (tn.data.gov.in), three tables. Year labels 2014-15, 2017-18 and 2018-19 were worked out by matching state totals with official Tamil Nadu figures (see the write-up), because the portal pages give no crop year. Nothing here has been submitted or published.
+Data: Tamil Nadu "Production of Principal Crops by Districts" (tn.data.gov.in), three tables. Year labels 2014-15, 2017-18 and 2018-19 were worked out by matching state totals with official Tamil Nadu figures (see the write-up), because the portal pages give no crop year. Demo video: https://youtu.be/E8vHLFS4Vrw
 
 | Path | What it is |
 |---|---|
